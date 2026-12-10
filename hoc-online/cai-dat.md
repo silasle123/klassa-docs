@@ -1,6 +1,6 @@
 ---
 title: "Cài đặt học online"
-description: "Thiết lập tên hiển thị, tài khoản nhận tiền, duyệt người đăng ký, kết nối Zoom, thông báo và hai trang chính sách của khu học online."
+description: "Thiết lập tên hiển thị, tài khoản nhận tiền, duyệt người đăng ký, kết nối Zoom, thông báo, đếm ngược kỳ thi và hai trang chính sách của khu học online."
 roles: [Quản trị viên, Quản lý chi nhánh]
 plugin: "Học online"
 order: 60
@@ -8,7 +8,7 @@ order: 60
 
 # Cài đặt học online
 
-Trang này chứa các thiết lập chung của khu học online: tên hiển thị, nơi nhận tiền khoá học, cách nhận người đăng ký mới, kết nối Zoom, thông báo và hai trang chính sách. Chỉ Quản trị viên và Quản lý chi nhánh vào được.
+Trang này chứa các thiết lập chung của khu học online: tên hiển thị, nơi nhận tiền khoá học, cách nhận người đăng ký mới, kết nối Zoom, thông báo, ngày thi chính thức để đếm ngược và hai trang chính sách. Chỉ Quản trị viên và Quản lý chi nhánh vào được.
 
 ::: steps
 1. Vào **Học online → Cài đặt**.
@@ -76,6 +76,8 @@ Các công tắc từng loại tin (mặc định đều bật):
 | **Thông báo trung tâm tự gửi** | Cho phép gửi tin tự soạn ở nút **Gửi thông báo** trong khoá học. |
 | **Nhắc sắp đứt chuỗi ngày học** | Mỗi 19h, học viên có chuỗi từ 3 ngày trở lên mà hôm nay chưa học. |
 | **Có người trả lời câu hỏi** | Có người trả lời câu học viên hỏi dưới bài học. |
+| **Kỳ thi theo lịch công bố điểm** | Kỳ thi theo lịch vừa công bố điểm và bảng xếp hạng, báo những học viên đã nộp bài của kỳ đó. |
+| **Kỳ thi theo lịch bị huỷ** | Quản trị huỷ một kỳ thi theo lịch, báo mọi học viên đã đăng ký kỳ đó. |
 | **Cấp tài khoản học online** | Cấp tài khoản cho học sinh đang học tại trung tâm, báo phụ huynh kèm tên đăng nhập và mật khẩu. |
 | **Đã nhận tiền, khoá học mở** | Tiền chuyển khoản về, báo người mua khoá đã vào học được. |
 
@@ -88,6 +90,22 @@ Mục **Báo cho nhân viên** báo cho người trong trung tâm khi có việc
 
 - **Học viên nộp bài tự luận**: báo thầy cô được phân công khoá đó để vào chấm. Khoá chưa phân công ai thì báo Quản trị viên và Quản lý chi nhánh.
 - **Học viên đặt câu hỏi**: báo thầy cô phụ trách khoá, cũng theo quy tắc trên.
+
+## Đếm ngược kỳ thi
+
+Mục **Đếm ngược kỳ thi** để bạn khai ngày các kỳ thi chính thức (ví dụ các đợt thi HSA, TSA của trường đại học). Học viên thấy kỳ gần nhất chưa diễn ra ở **Bàn học** (thẻ **Kỳ thi sắp tới**) và ở đầu trang **Thi thử**, kèm số tháng, ngày, giờ còn lại.
+
+::: steps
+1. Bấm **Thêm kỳ thi**.
+2. Nhập **Tên kỳ thi**, ví dụ "TSA đợt 1, ĐH Bách khoa Hà Nội".
+3. Chọn **Hình thức**: TSA, HSA hoặc Kỳ thi khác.
+4. Chọn **Ngày thi** và **Giờ bắt đầu (24 giờ)**, theo giờ Việt Nam.
+5. Bấm **Lưu cài đặt**.
+:::
+
+Khai tối đa 6 kỳ. Kỳ đã qua tự ẩn với học viên (trên trang cài đặt ghi "Đã qua — học viên không thấy") nhưng vẫn chiếm một chỗ trong 6 kỳ, nên bấm **Xoá** bớt khi đầy. Để trống cả mục thì học viên không thấy đếm ngược. Thiếu tên hoặc ngày ở một dòng thì trang không lưu và báo dòng nào còn thiếu.
+
+Mục này chỉ để đếm ngược. Muốn tổ chức một buổi thi thử chung có đăng ký và xếp hạng thì dùng [kỳ thi theo lịch](quan-ly-ky-thi.md) ở từng đề.
 
 ## Điều khoản và chính sách hoàn tiền
 

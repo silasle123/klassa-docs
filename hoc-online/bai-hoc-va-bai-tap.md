@@ -52,7 +52,7 @@ Xem thêm [Lớp LIVE](lop-live.md) để đặt nhiều buổi cùng lúc.
 
 Ngoài tên và chương, bạn đặt:
 
-- **Thời gian làm bài (phút)**, từ 5 đến 180.
+- **Thời gian làm bài (phút)**, từ 5 đến 600.
 - **Số lượt làm bài**: không giới hạn (đề luyện tập), 1 lượt (như thi thật), 2, 3 hoặc 5 lượt. Hết lượt thì chỉ xem lại được bài cũ.
 - **Mở đề từ** và **Đóng đề lúc**: để trống là mở ngay, không đóng.
 - **Trộn thứ tự câu hỏi**.
@@ -93,6 +93,13 @@ Bài không có câu hỏi thì học viên chỉ cần xem video là xong.
 ### Các dạng câu khi soạn tay
 
 Ô **Dạng câu** có: **Trắc nghiệm 1 đáp án**, **Chọn nhiều đáp án**, **Đúng / Sai từng ý**, **Điền đáp án**, **Kéo thả**, **Tự luận (giáo viên chấm)**. Mỗi câu có thể có **Ảnh minh hoạ**, **Lời giải** (hiện cho học viên sau khi nộp) và **Điểm của câu này**. Chọn nhiều đáp án thì tick ít nhất 2 đáp án đúng.
+
+Hai ô không bắt buộc ở cuối hộp soạn câu:
+
+- **Video chữa (link YouTube)**: link video chữa câu này, để ở chế độ Không công khai trên YouTube. Với bài kiểu **Đề thi**, học viên thấy nút **Video chữa** khi xem lại bài sau khi nộp, nếu đề cho xem đáp án. Video cũng hiện ở sổ câu sai của học viên.
+- **Mức độ**: Nhận biết, Thông hiểu, Vận dụng hoặc Vận dụng cao. Câu lấy từ ngân hàng câu hỏi tự mang theo mức độ đã gắn trong ngân hàng.
+
+Bài kiểu **Đề thi** có thêm nút **Gắn văn bản đọc hiểu** ở danh sách câu, để dán một văn bản dùng chung cho nhiều câu. Cách làm xem [Kho đề thi thử](kho-de-thi-thu.md).
 
 ### Nhập câu từ Word, PDF hoặc ảnh bằng AI
 

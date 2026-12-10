@@ -28,6 +28,8 @@ Trên [app KLASSA](../mobile/cai-dat-app.md), thanh dưới của học sinh g�
 - **Thành tích**
 - **Đánh giá thầy cô**, chỉ hiện khi trung tâm bật
 
+Ô **Luyện đề** mở danh sách đề trong các khoá của em, kèm các mục **Đề thi thử công khai**, **Lịch sử thi**, **Sổ câu sai** và **Kỳ thi theo lịch**. Đề HSA, TSA thi thực chiến cả đề, hoặc luyện riêng từng phần nếu đề cho phép. Xem [Phòng thi thử và thi HSA, TSA](../hoc-online/phong-thi.md) và [Lịch sử thi, sổ câu sai và tiến bộ điểm](../hoc-online/ket-qua-va-so-cau-sai.md).
+
 Học sinh không có điểm danh và học phí. Hai mục này dành cho phụ huynh và nhân viên.
 
 ::: warning Tài khoản chờ duyệt

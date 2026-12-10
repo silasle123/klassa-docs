@@ -28,7 +28,7 @@ Mỗi học viên tìm thấy hiện một thẻ gồm:
 - Tên và **Mã học viên**.
 - Số ngày học liên tiếp (nếu có).
 - Từng khoá đang học: số bài đã xong trên tổng số bài và phần trăm tiến độ.
-- **Thi thử tốt nhất**: điểm của lượt thi thử có tỉ lệ đúng cao nhất.
+- **Thi thử tốt nhất**: điểm của lượt thi thực chiến có tỉ lệ đúng cao nhất. Lượt luyện tập từng phần không tính, lượt của kỳ thi theo lịch chỉ tính khi kỳ thi đã công bố điểm.
 
 Chỉ những học viên có tài khoản đã được duyệt mới hiện ra. Tài khoản chưa vào khoá nào sẽ có dòng nhắc nhắn trung tâm để được xếp khoá.
 

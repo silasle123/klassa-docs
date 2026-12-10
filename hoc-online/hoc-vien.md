@@ -1,6 +1,6 @@
 ---
 title: "Học viên học online từ A đến Z"
-description: "Học viên đăng ký, vào bàn học, học bài, xem lịch, theo dõi điểm và huy hiệu, mua khoá học."
+description: "Học viên đăng ký, vào bàn học, học bài, xem lịch, theo dõi điểm và huy hiệu, luyện thi thử, mua khoá học."
 roles: [Học sinh, Phụ huynh]
 plugin: "Học online"
 order: 10
@@ -51,10 +51,11 @@ Quên mật khẩu thì liên hệ trung tâm để được cấp lại. Trang 
 - Thẻ khoá đang học, nút **Học tiếp ngay** (hoặc **Bắt đầu ngay** nếu chưa học bài nào).
 - Bốn số liệu: **Điểm kinh nghiệm**, **Khoá đang học**, **Bài đã hoàn thành**, **Ngày học liên tiếp**.
 - Mục **Lớp trực tuyến của tôi** khi có buổi học trực tiếp sắp tới.
+- Thẻ **Tiến bộ điểm thi** khi bạn đã thi thực chiến đề HSA hoặc TSA, và thẻ **Kỳ thi sắp tới** đếm ngược tới kỳ thi chính thức nếu trung tâm đã khai ngày thi. Xem [Lịch sử thi, sổ câu sai và tiến bộ điểm](ket-qua-va-so-cau-sai.md).
 - Thẻ từng khoá kèm tiến độ và bảng xếp hạng tuần của khoá.
 - Các huy hiệu đã nhận.
 
-Menu của khu học gồm: **Bàn học**, **Khoá học**, **Lịch học**, **Điểm & thành tích**, **Đơn hàng**, **Thông tin cá nhân**. Mục **Đánh giá thầy cô** chỉ hiện khi trung tâm bật tính năng này (mặc định tắt), xem [Đánh giá thầy cô](../hoc-tap/danh-gia-thay-co.md).
+Menu của khu học gồm: **Bàn học**, **Khoá học**, **Lịch học**, **Điểm & thành tích**, **Lịch sử thi**, **Sổ câu sai**, **Kỳ thi theo lịch**, **Đơn hàng**, **Thông tin cá nhân**. Mục **Đánh giá thầy cô** chỉ hiện khi trung tâm bật tính năng này (mặc định tắt), xem [Đánh giá thầy cô](../hoc-tap/danh-gia-thay-co.md).
 
 ## Mua khoá học
 
@@ -137,7 +138,9 @@ Trang **Thông tin cá nhân** có các tab: **Khoá của tôi**, **Đơn đã 
 
 ## Thi thử, tra cứu và hỏi bài
 
-- Làm đề thi thử, xem bảng xếp hạng từng đề: [Phòng thi thử](phong-thi.md).
+- Làm đề thi thử, thi thực chiến hoặc luyện từng phần đề HSA, TSA, xem bảng xếp hạng từng đề: [Phòng thi thử](phong-thi.md).
+- Xem lại các lượt đã thi, ôn câu sai, theo dõi biểu đồ điểm: [Lịch sử thi, sổ câu sai và tiến bộ điểm](ket-qua-va-so-cau-sai.md).
+- Đăng ký và dự kỳ thi thử chung theo giờ của trung tâm: [Kỳ thi theo lịch](ky-thi-theo-lich.md).
 - Phụ huynh tra nhanh tiến độ của con bằng số điện thoại: [Tra cứu bằng số điện thoại](tra-cuu.md).
 - Hỏi bài bằng trợ lý AI trên app điện thoại: [Gia sư AI](gia-su-ai.md).
 

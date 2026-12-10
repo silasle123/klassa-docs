@@ -32,7 +32,7 @@ Quản trị viên và Quản lý chi nhánh thấy toàn bộ. Giáo viên và 
 | --- | --- | --- |
 | **Tổng quan** | Xem việc đang chờ. Quản trị viên còn thấy tiền thu được, đơn mới, học viên chờ duyệt | Có (chỉ phần việc của mình, không có số tiền) |
 | **Khoá học** | Tạo khoá, soạn chương, bài, câu hỏi | Có |
-| **Thi thử** | Kho đề thi thử công khai, tách khỏi khoá học | Có |
+| **Thi thử** | Kho đề thi thử công khai, tách khỏi khoá học. Quản trị viên và Quản lý chi nhánh còn tạo kỳ thi theo lịch và hiệu chỉnh điểm IRT ở đây | Có (soạn đề; không có kỳ thi theo lịch và hiệu chỉnh IRT) |
 | **Lớp học trực tuyến** | Đặt lịch buổi học trực tuyến | Có |
 | **Chấm bài** | Chấm bài tự luận học viên nộp | Có |
 | **Hỏi đáp** | Trả lời câu hỏi học viên hỏi dưới bài học | Có |
@@ -50,6 +50,7 @@ Với Quản trị viên và Quản lý chi nhánh, trang này gom việc cần 
 - [Tạo khoá học](tao-khoa-hoc.md)
 - [Bài học và bài tập](bai-hoc-va-bai-tap.md)
 - [Kho đề thi thử](kho-de-thi-thu.md)
+- [Tổ chức kỳ thi theo lịch và hiệu chỉnh điểm IRT](quan-ly-ky-thi.md)
 - [Lớp LIVE](lop-live.md)
 - [Cài đặt học online](cai-dat.md)
 
