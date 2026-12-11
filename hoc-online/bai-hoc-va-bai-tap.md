@@ -88,6 +88,8 @@ Phần **Hạn nộp và điểm đạt** có **Hạn nộp bài** (để trốn
 | **Nhập từ Word/PDF** | AI đọc tệp đề và tách từng câu. |
 | **Sinh đề theo độ khó** | Chỉ hiện ở bài kiểu **Đề thi**. Chọn chương và số câu cho mỗi mức: Nhận biết, Thông hiểu, Vận dụng, Vận dụng cao. Hệ thống bốc ngẫu nhiên trong ngân hàng câu hỏi. |
 
+Đề chuẩn nhiều phần HSA, TSA (xem [Kho đề thi thử](kho-de-thi-thu.md)): ba cách **Lấy câu từ ngân hàng câu hỏi**, **Sinh đề theo độ khó** và **Nhập từ Excel** đều có ô chọn phần, câu thêm vào nằm cuối phần đó. Phần Khoa học của HSA chia chủ đề thì chọn thêm **Chủ đề**. Với Excel, file mẫu của đề nhiều phần có sẵn cột **Phần**: ghi khoá, tên hoặc số thứ tự phần cho từng dòng; dòng để trống thì vào **Phần mặc định** chọn trên hộp. Danh sách câu của đề nhiều phần hiện theo từng phần, đánh số như trong phòng thi.
+
 Bài không có câu hỏi thì học viên chỉ cần xem video là xong.
 
 ### Các dạng câu khi soạn tay

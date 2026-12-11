@@ -16,7 +16,7 @@ Trang này dành cho học viên. Cách tạo kỳ thi ở khu quản trị xem 
 
 Có hai chỗ:
 
-- Trang **Thi thử**, mục **Kỳ thi theo lịch**. Ai cũng xem được, không cần đăng nhập. Mỗi thẻ ghi giờ thi, hạn đăng ký, số người đã đăng ký và số chỗ (nếu trung tâm giới hạn). Bấm **Đăng ký** để sang trang Kỳ thi theo lịch. Kỳ đã hết hạn đăng ký hoặc đủ chỗ thì nút là **Xem kỳ thi**.
+- Trang **Thi thử**, mục **Kỳ thi theo lịch**. Ai cũng xem được, không cần đăng nhập (trừ kỳ thi của nhóm đề trung tâm chỉ dành cho một số khối, lớp hoặc học sinh: phải đăng nhập đúng tài khoản trong danh sách mới thấy và đăng ký được). Mỗi thẻ ghi giờ thi, hạn đăng ký, số người đã đăng ký và số chỗ (nếu trung tâm giới hạn). Bấm **Đăng ký** để sang trang Kỳ thi theo lịch. Kỳ đã hết hạn đăng ký hoặc đủ chỗ thì nút là **Xem kỳ thi**.
 - Menu của khu học, mục **Kỳ thi theo lịch**. Trang chia hai nhóm: **Sắp diễn ra** và **Đã diễn ra**.
 
 Đừng nhầm với thẻ **Kỳ thi sắp tới** ở **Bàn học**. Thẻ đó chỉ đếm ngược tới ngày thi chính thức (ví dụ đợt thi HSA, TSA của trường đại học) do trung tâm khai, không đăng ký hay vào thi được.

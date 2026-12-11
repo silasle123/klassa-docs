@@ -14,7 +14,7 @@ Làm xong, xem lại điểm và các câu sai ở [Lịch sử thi, sổ câu s
 
 ## Chọn đề
 
-Mở **Thi thử** trên thanh trên cùng. Bạn xem được danh sách đề mà không cần đăng nhập. Mỗi đề cho biết số phút, số câu, ngưỡng đạt (nếu có) và số lượt đã thi.
+Mở **Thi thử** trên thanh trên cùng. Bạn xem được danh sách đề mà không cần đăng nhập. Một số nhóm đề trung tâm chỉ dành cho một số khối, lớp hoặc học sinh: bạn cần đăng nhập đúng tài khoản học viên mới thấy các nhóm đó. Mỗi đề cho biết số phút, số câu, ngưỡng đạt (nếu có) và số lượt đã thi.
 
 - Có nhiều nhóm đề thì bấm tên nhóm để lọc, bấm **Tất cả** để xem hết.
 - Gõ vào ô **Tìm theo tên đề…** để tìm nhanh.

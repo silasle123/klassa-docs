@@ -90,6 +90,7 @@ Bấm vào đề trong danh sách. Đầu trang đề có các nút:
 - **Công bố điểm**: chỉ hiện khi đề còn **Chưa công bố**.
 - **Ẩn đáp án** / **Hiện đáp án**: ẩn hoặc hiện đáp án trên màn hình.
 - **In / PDF**: in đề. Trong hộp in, bỏ tích "Đầu trang và chân trang" để bản in không bị chèn địa chỉ trang.
+- **Đưa vào phòng thi**: chép đề này thành đề thi online trong Học online, xem [bên dưới](#dua-vao-phong-thi).
 - **Thao tác khác**: **Xuất Excel bảng điểm**, **Xuất Word đề + đáp án (.docx)**, **Sửa thông tin đề**, **Sao chép sang lớp khác**, **Sinh mã đề (trộn)**, **Xoá đề**.
 
 Các lệnh **Sửa thông tin đề**, **Sao chép sang lớp khác**, **Sinh mã đề (trộn)** và **Xoá đề** chỉ hiện với người tạo đề, Quản trị viên, Quản lý chi nhánh và Quản lý.
@@ -130,6 +131,34 @@ Dùng khi một đề dùng cho nhiều lớp cùng môn.
 :::
 
 Đề mới có cùng thông tin và câu hỏi. Điểm học sinh và mã đề không được sao chép sang.
+
+Ô **Lớp đích**, cũng như ô chọn lớp khi tạo đề, chỉ hiện lớp đang học. Lớp đã tạm dừng, đã kết thúc hoặc đã huỷ không có trong danh sách. Đề đã gán lớp thì không đổi sang lớp khác được, nên chọn đúng lớp trước khi giao bài thi online cho học sinh.
+
+### Đưa vào phòng thi {#dua-vao-phong-thi}
+
+Dùng khi muốn học sinh làm đề này online trong [Kho đề thi thử](../hoc-online/kho-de-thi-thu.md) hoặc trong một khoá học, kể cả theo dạng HSA, TSA. Câu được chép kèm đáp án, lời giải và hình.
+
+::: steps
+1. Bấm **Đưa vào phòng thi** ở đầu trang đề.
+2. Ở mục **Đưa vào đâu**, chọn **Kho đề thi thử** rồi chọn **Nhóm đề**, hoặc chọn **Một khoá học** rồi chọn **Khoá học** và **Chương**.
+3. Chọn **Dạng đề**: **Đề tự do**, HSA hoặc TSA. Đề tự do nhập **Thời gian làm bài (phút)** từ 5 đến 600; đề HSA, TSA lấy giờ theo khung chuẩn.
+4. Sửa **Tên đề** nếu cần, chọn **Số lượt làm bài**.
+5. Với HSA, TSA: ở mục **Xếp phần cho từng câu**, chọn phần (và chủ đề với phần Khoa học của HSA) cho từng câu. Muốn nhanh thì nhập **Câu từ** … **đến** … rồi chọn phần cho cả dải.
+6. Bấm **Đưa vào phòng thi**. Trang soạn đề vừa tạo mở ra.
+:::
+
+Lưu ý khi chép:
+
+- Câu tự luận không chép sang, vì phòng thi online chỉ chấm câu tự động. Trang liệt kê các câu này ở mục **Câu không chép sang**.
+- Câu có hình máy vẽ mà chưa chép được hình thì nằm ở mục **Cần thêm hình tay sau khi chép**. Mở đề trong Học online rồi thêm hình cho các câu đó.
+- Đề tự do giữ tỉ lệ điểm giữa các câu (quy về số nguyên). Đề HSA, TSA mỗi câu 1 điểm, điểm từng phần quy theo thang chuẩn.
+- Phòng thi online chấm câu Đúng/Sai theo cả câu: sai một ý là câu đó 0 điểm. Đề giấy thì chấm từng ý, nên điểm hai bên có thể khác nhau.
+- Câu trả lời ngắn được thêm dòng "Đáp án: ___" để học sinh điền. Đáp án có dấu | thì không chép sang, cần soạn tay trong Học online.
+- Đề đưa vào Kho đề thi thử chưa công khai, bật **Công khai trong phòng thi thử** khi sẵn sàng. Đề đưa vào khoá đang mở bán thì học viên của khoá thấy ngay.
+
+Chép một lần: sửa đề gốc về sau không tự đổi đề trong phòng thi. Trong trang soạn đề ở Học online có dòng **Chép từ đề kiểm tra** kèm nút **Cập nhật lại từ đề gốc**. Nút chỉ bấm được khi đề chưa ai làm. Cập nhật lại sẽ thay toàn bộ câu, câu đã sửa tay trong phòng thi sẽ mất.
+
+Quản trị viên và Quản lý chi nhánh đưa đề vào mọi nhóm đề và mọi khoá. Giáo viên, trợ giảng chỉ đưa vào nhóm đề mình được vào (xem [Ai được vào nhóm đề](../hoc-online/kho-de-thi-thu.md#ai-duoc-vao-nhom-de)) và khoá mình được phân công. Không có chỗ nào được phép thì trang báo không tìm thấy.
 
 ### Tab Thống kê
 

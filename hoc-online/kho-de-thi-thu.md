@@ -10,7 +10,7 @@ order: 40
 
 Kho đề là nơi để mọi người thi thử mà không cần mua khoá. Đề nào đang công khai thì hiện ở phòng thi thử và khối Thi thử ngoài trang chủ. Đề nằm trong một khoá học là bài kiểm tra của khoá đó, không hiện ở kho này.
 
-Kho đề là của chung, nên giáo viên nào cũng soạn được, không cần được gán khoá.
+Kho đề là của chung: giáo viên nào cũng soạn được, không cần được gán khoá. Muốn một nhóm đề chỉ dành cho vài lớp, vài học sinh hay vài giáo viên thì dùng mục **Ai được vào**, xem [bên dưới](#ai-duoc-vao-nhom-de).
 
 ![Trang Thi thử với nút Thêm nhóm đề và Phòng thi thử](../assets/screenshots/hoc-online-kho-de-thi-thu.webp)
 
@@ -25,6 +25,31 @@ Kho đề là của chung, nên giáo viên nào cũng soạn được, không c
 :::
 
 Bấm biểu tượng bút cạnh tên nhóm để đổi tên, biểu tượng thùng rác để xoá. Nhóm còn đề bên trong thì chưa xoá được: xoá hết đề hoặc chuyển đề sang nhóm khác trước.
+
+## Ai được vào nhóm đề {#ai-duoc-vao-nhom-de}
+
+Mặc định mọi học viên và mọi giáo viên, trợ giảng đều vào được mọi nhóm đề. Ví dụ đề HSA, TSA chủ yếu dành cho lớp 12: bạn giới hạn nhóm đề đó để các khối khác không thấy.
+
+Mỗi nhóm có hai nhãn tóm tắt ngay dưới tên nhóm, ví dụ "Tất cả học viên" và "GV/TG: tất cả". Nhóm đã giới hạn có nhãn nền cam, ví dụ "Khối 12 · 3 lớp · 5 học sinh". Chỉ **Quản trị viên** và **Quản lý chi nhánh** đổi được mục này.
+
+::: steps
+1. Vào **Học online → Thi thử**, ở nhóm cần chỉnh bấm **Ai được vào**.
+2. Phần **Học sinh**: chọn **Tất cả** hoặc **Giới hạn**. Khi giới hạn, chọn một hay nhiều cách:
+   - **Khối**: bấm số khối, ví dụ 12. Khối tính theo lớp học sinh đang học.
+   - **Lớp**: tìm theo tên, mã lớp hoặc khối rồi tích lớp.
+   - **Từng học sinh**: gõ tên, mã học sinh hoặc số điện thoại rồi bấm **Chọn**.
+3. Phần **Nhân sự**: chọn **Tất cả GV/TG** hoặc **Chỉ người được chọn**, rồi tích từng giáo viên, trợ giảng. Quản trị viên và Quản lý chi nhánh luôn vào được.
+4. Bấm **Lưu**.
+:::
+
+Học sinh được vào khi khớp bất kỳ điều nào: thuộc khối đã chọn, học lớp đã chọn, hoặc được chọn tên. Giới hạn mà chưa chọn ai thì hộp hiện dòng cam "Chưa chọn ai", nghĩa là không học viên nào vào được nhóm đó.
+
+Khi một nhóm đã giới hạn:
+
+- Đề của nhóm không hiện ở trang thi thử công khai và khối Thi thử ngoài trang chủ với khách và học viên ngoài danh sách. Học viên trong danh sách đăng nhập là thấy.
+- Kỳ thi theo lịch của nhóm chỉ người trong danh sách đăng ký và vào thi được. Người đã đăng ký từ trước nhưng nay ngoài danh sách sẽ không vào thi được.
+- Học viên đã làm đề trước khi nhóm bị giới hạn vẫn xem lại được bài cũ, nhưng không mở được lượt mới.
+- Giáo viên, trợ giảng không có tên thì không thấy nhóm đó ở trang Thi thử, không soạn và không xem được bài làm của đề trong nhóm.
 
 ## Thêm đề
 
@@ -41,6 +66,8 @@ Bấm biểu tượng bút cạnh tên nhóm để đổi tên, biểu tượng 
 | Đề tự do | Một đồng hồ, bạn tự đặt số câu. |
 | HSA | Đánh giá năng lực ĐHQGHN: 150 câu, 195 phút, 150 điểm. |
 | TSA | Đánh giá tư duy Bách khoa Hà Nội: 100 câu, 150 phút, 100 điểm. |
+
+Đã có sẵn đề ở mục Đề kiểm tra thì không cần soạn lại: mở đề đó, bấm **Đưa vào phòng thi**, xem [Đề kiểm tra](../hoc-tap/bai-danh-gia.md#dua-vao-phong-thi).
 
 Đề HSA và TSA có 3 phần đúng chuẩn kỳ thi, mỗi phần một đồng hồ riêng, làm xong phần nào khoá phần đó. Khi soạn câu, bạn chọn câu thuộc phần nào (và chủ đề, với phần Khoa học của HSA). Phòng thi vẫn mở được khi số câu chưa đủ chuẩn, thẻ đề sẽ ghi "rút gọn".
 
@@ -103,5 +130,9 @@ Bấm **Xoá đề** sẽ mất luôn câu hỏi, mọi lượt thi, bảng xế
 :::
 
 ::: details Có bắt buộc đăng nhập mới thi thử được không?
-Ai cũng thấy đề công khai và vào thi được, nhưng cần tài khoản để lưu điểm.
+Ai cũng thấy đề công khai và vào thi được, nhưng cần tài khoản để lưu điểm. Riêng nhóm đề đã giới hạn ở mục **Ai được vào** thì phải đăng nhập bằng tài khoản học viên trong danh sách mới thấy.
+:::
+
+::: details Học sinh lớp 12 nói không thấy đề HSA?
+Mở **Ai được vào** của nhóm đề. Nếu nhóm giới hạn theo khối thì khối tính theo lớp em đang học (ghi danh đang học). Em chưa được xếp lớp nào thì chọn tên em ở mục **Từng học sinh**.
 :::
