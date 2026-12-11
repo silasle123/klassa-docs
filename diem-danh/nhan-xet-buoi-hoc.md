@@ -22,7 +22,7 @@ Bạn viết nhận xét từ trang điểm danh, ngay sau khi buổi học di�
 6. Bấm **Lưu tất cả**.
 :::
 
-Em nào chưa có đánh giá hay nội dung nào thì không được lưu. Nếu không em nào có nội dung, hệ thống báo "Vui lòng nhập ít nhất 1 nhận xét".
+Chấm sao không bắt buộc: chỉ viết lời nhận xét cũng lưu được, trên web lẫn trên app điện thoại. Em nào chưa có đánh giá hay nội dung nào thì không được lưu. Nếu không em nào có nội dung, hệ thống báo "Vui lòng nhập ít nhất 1 nhận xét".
 
 Bạn cũng mở được hộp này từ tab **Nhận xét** trong trang chi tiết lớp, hoặc từ trang **Nhận xét còn thiếu** (xem bên dưới).
 
@@ -59,11 +59,15 @@ Trang có ba tab:
 
 | Tab | Dùng để |
 | --- | --- |
-| **Danh sách** | Xem từng nhận xét: ngày, lớp, học sinh, giáo viên, ba điểm đánh giá và nội dung. Bấm biểu tượng bút để sửa, biểu tượng thùng rác để xoá. |
-| **Theo buổi** | Xem nhận xét gom theo từng buổi học của lớp. |
-| **Báo cáo** | Xem **Số nhận xét**, **Số lớp có nhận xét**, điểm trung bình toàn bộ phạm vi, bảng **Theo lớp** và **Hoạt động giáo viên** (mỗi người viết bao nhiêu nhận xét). |
+| **Danh sách** | Xem từng nhận xét: ngày, lớp, người viết, học sinh, các điểm sao đã chấm và nội dung. Nhận xét không chấm sao ghi "Chưa chấm sao". Bấm biểu tượng bút để sửa, biểu tượng thùng rác để xoá. |
+| **Theo buổi** | Xem nhận xét gom theo từng buổi học của lớp. Tab này hiện tối đa 2.000 nhận xét mới nhất trong khoảng lọc. Nhiều hơn thì trang nhắc bạn thu hẹp khoảng ngày hoặc chọn một lớp. |
+| **Báo cáo** | Xem bốn ô **Nhận xét**, **Có chấm sao**, **Lớp có nhận xét**, **Người viết**, khung **Điểm sao trung bình** (chỉ tính trên các nhận xét có chấm sao), bảng **Theo lớp** và **Theo người viết** (mỗi người đứng tên bao nhiêu nhận xét). |
 
-Các ô lọc dùng chung cho cả ba tab: khoảng ngày (**Từ ngày**, **Đến ngày**, mặc định 30 ngày gần nhất), **Cơ sở** (chỉ Quản trị viên, Quản lý chi nhánh, Quản lý thấy), **Lớp**, **Giáo viên** và **Sao tối thiểu**. Ô **Giáo viên** chỉ xuất hiện khi danh sách đã có nhận xét, vì tên các giáo viên được lấy từ chính các nhận xét đang hiển thị. Bấm **Đặt lại** để về mặc định. Bấm **Xuất Excel** để tải danh sách ra file (không có với Lễ tân kiêm trợ giảng).
+Các ô lọc dùng chung cho cả ba tab: khoảng ngày (**Từ** ... **đến**, mặc định 30 ngày gần nhất), **Cơ sở** (chỉ Quản trị viên thấy, khi trung tâm có nhiều cơ sở), **Lớp**, **Người viết** và **Sao tối thiểu**. Ô **Sao tối thiểu** giữ lại các nhận xét mà mọi tiêu chí đã chấm đều từ mức bạn chọn trở lên, nhận xét không chấm sao bị loại. Bấm **Bỏ lọc** để về mặc định.
+
+Nút **Xuất Excel** tải danh sách đang lọc ra tệp. Nút này chỉ có với Quản trị viên và Quản lý chi nhánh.
+
+Khi người khác sửa một nhận xét, tên người viết ban đầu vẫn được giữ.
 
 ::: warning Lưu ý
 Xoá nhận xét chỉ hỏi xác nhận một lần ở hộp **Xoá nhận xét?**. Nhận xét đã xoá không khôi phục được.
@@ -91,5 +95,5 @@ Nút hiện khi buổi đã điểm danh xong. Buổi chưa điểm danh thì ch
 :::
 
 ::: details Sao tôi không thấy Cơ sở trong ô lọc?
-Ô **Cơ sở** chỉ dành cho Quản trị viên, Quản lý chi nhánh và Quản lý. Vai khác chỉ thấy nhận xét của lớp mình.
+Ô **Cơ sở** chỉ dành cho Quản trị viên, và chỉ hiện khi trung tâm có nhiều cơ sở. Quản lý chi nhánh và Quản lý luôn xem theo cơ sở của mình. Giáo viên, trợ giảng chỉ thấy nhận xét của lớp mình.
 :::

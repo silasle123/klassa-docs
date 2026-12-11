@@ -1,46 +1,62 @@
 ---
 title: "Danh sách giáo viên"
-description: "Tra cứu giáo viên của trung tâm, số lớp đang phụ trách và đi nhanh tới lịch dạy."
+description: "Xem ai đang dạy lớp nào, tìm giáo viên và trợ giảng, đi nhanh tới lịch dạy."
 roles: [Quản trị viên, Quản lý chi nhánh, Quản lý]
 order: 80
 ---
 
 # Danh sách giáo viên
 
-Trang này giúp bạn biết trung tâm có bao nhiêu giáo viên, ai đang dạy lớp nào và ai đã nghỉ. Trang chỉ liệt kê tài khoản mang vai **Giáo viên**. Trợ giảng và các vai khác xem ở [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md).
+Trang này trả lời một câu hỏi: ai đang dạy lớp nào. Ở đây bạn chỉ xem. Thêm người mới, sửa hồ sơ, lương, hợp đồng đều làm ở [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md), để mỗi người chỉ có một bộ hồ sơ.
 
 ## Xem và tìm giáo viên
 
 ::: steps
 1. Vào **Giáo viên** ở menu bên trái.
-2. Bốn ô số ở đầu trang: **Tổng giáo viên**, **Đang làm việc**, **KN trung bình** (số năm kinh nghiệm) và **Tổng lớp phụ trách**.
-3. Gõ vào ô **Tìm kiếm giáo viên theo tên, email, số điện thoại...** để tìm.
-4. Ở ô **Trạng thái** chọn **Tất cả**, **Đang hoạt động** hoặc **Không hoạt động**. Trang mặc định hiện **Tất cả**, gồm cả giáo viên đã nghỉ.
+2. Hai số ở đầu trang: **Đang làm** (số người còn làm việc) và **Lớp đang chạy** (số lớp đang hoạt động mà những người này đang dạy).
+3. Chọn vai muốn xem: **Giáo viên** (mặc định), **Trợ giảng** hoặc **Tất cả**.
+4. Ở ô **Trạng thái** chọn **Đang làm** (mặc định), **Đã nghỉ** hoặc **Tất cả**.
+5. Trung tâm có nhiều cơ sở thì có thêm ô **Cơ sở**.
+6. Gõ vào ô tìm để tìm theo tên, email, số điện thoại, mã nhân viên hoặc tên lớp.
 :::
 
-![Trang Quản lý Giáo viên với bốn ô số và thẻ giáo viên](../assets/screenshots/giao-vien-danh-sach.webp)
+![Trang Giáo viên với bảng người dạy và các lớp đang dạy](../assets/screenshots/giao-vien-danh-sach.webp)
 
-Mỗi giáo viên có một thẻ ghi họ tên, email, số điện thoại (chỉ hiện khi hồ sơ đã có số), cơ sở, mã nhân viên, trạng thái (**Đang hoạt động** hoặc **Không hoạt động**) và số năm kinh nghiệm. Bốn ô số nhỏ trong thẻ là **Lớp học**, **Chuyên môn** (số môn), **Năm KN** và **Trạng thái**. Thẻ còn có khối **Thông tin nhân sự** (**Mã NV**, **Chức vụ**, **Phòng ban**, **Loại hợp đồng**, hiện khi giáo viên đã có hồ sơ nhân sự), danh sách chuyên môn, **Lớp đang dạy** (hiện tối đa 5 lớp, còn lại ghi "+N lớp khác") và ngày **Gia nhập**.
+Bảng có các cột:
 
-Hai nút cuối thẻ:
+- **Họ tên**, kèm số điện thoại và email.
+- **Vai · mã NV**: vai (**Giáo viên** hoặc **Trợ giảng**), mã nhân viên và chức vụ lấy từ hồ sơ nhân sự.
+- **Cơ sở**: chỉ hiện khi trung tâm có nhiều cơ sở.
+- **Lớp đang dạy**: số lớp và tên từng lớp.
+- **Trạng thái**: **Đang làm** hoặc **Đã nghỉ**.
 
-- **Lịch dạy**: mở [thời khóa biểu](../lop-hoc/lich-day.md) đã lọc sẵn theo giáo viên đó.
-- **Chi tiết**: mở [hồ sơ giáo viên](chi-tiet.md).
+Cột **Lớp đang dạy** chỉ đếm lớp đang hoạt động (kể cả lớp đã đầy) mà người đó còn được phân công. Lớp đã kết thúc và lớp người đó đã thôi dạy không tính.
 
-Nút **Làm mới** tải lại danh sách. Nút **Thêm giáo viên mới** xem ở [Thêm giáo viên](them-moi.md).
+Hai nút ở cuối mỗi dòng:
+
+- **Lịch dạy**: mở [thời khóa biểu](../lop-hoc/lich-day.md) đã lọc sẵn theo người đó.
+- **Chi tiết**: mở [trang chi tiết](chi-tiet.md) với các lớp và lịch tuần.
+
+Nút **Quản lý ở Nhân sự** ở đầu trang mở thẳng [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md). Nút này chỉ hiện với Quản trị viên và Quản lý chi nhánh.
 
 ## Ai xem được gì
 
-Quản trị viên, Quản lý chi nhánh và Quản lý mở được trang này (mục **Giáo viên** trong menu). Lễ tân, Kế toán, Giáo viên và Trợ giảng không mở được. Nút **Thêm giáo viên mới** và nút **Chỉnh sửa** ở hồ sơ chỉ hiện với Quản trị viên và Quản lý chi nhánh, vai Quản lý chỉ xem. Lương, số tài khoản, mã số thuế, giấy tờ cá nhân chỉ hiện cho Quản trị viên và Quản lý chi nhánh, các vai còn lại không thấy.
+Quản trị viên, Quản lý chi nhánh và Quản lý mở được trang này (mục **Giáo viên** trong menu). Lễ tân, Kế toán, Giáo viên và Trợ giảng không mở được. Trang không hiện lương, số tài khoản, mã số thuế hay giấy tờ cá nhân. Các mục đó nằm ở hồ sơ nhân sự, chỉ Quản trị viên và Quản lý chi nhánh xem được.
+
+Nếu cột **Vai · mã NV** ghi "Chưa có hồ sơ nhân viên", tài khoản đó chưa có hồ sơ ở khu Nhân sự nên chưa được tính lương. Hãy tạo hồ sơ cho người đó ở [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md) bằng đúng email của tài khoản.
 
 ## Câu hỏi thường gặp
 
-::: details Sao trợ giảng không có trong danh sách?
-Trang này chỉ liệt kê vai **Giáo viên**. Trợ giảng và lễ tân kiêm trợ giảng được xếp vào lớp ở [Chỉnh sửa lớp học](../lop-hoc/chinh-sua.md).
+::: details Nút Thêm giáo viên mới đâu rồi?
+Trang này không còn nút thêm và sửa. Bạn thêm giáo viên ở khu Nhân sự, xem [Thêm giáo viên mới](them-moi.md). Người vừa thêm sẽ tự hiện ở đây.
+:::
+
+::: details Sao tôi không thấy trợ giảng?
+Trang mặc định chỉ hiện vai **Giáo viên**. Chọn **Trợ giảng** hoặc **Tất cả** ở ô chọn vai.
 :::
 
 ::: details Giáo viên đã nghỉ có còn hiện không?
-Trang mặc định hiện **Tất cả**, nên bạn vẫn thấy người đã nghỉ, thẻ ghi **Không hoạt động**. Các ô chọn giáo viên ở những trang khác chỉ liệt kê người còn làm việc.
+Trang mặc định chỉ hiện người **Đang làm**. Chọn **Đã nghỉ** hoặc **Tất cả** ở ô **Trạng thái** để xem cả người đã nghỉ. Các ô chọn giáo viên ở những trang khác chỉ liệt kê người còn làm việc.
 :::
 
 ::: details Giáo viên nghỉ việc rồi, lớp của họ có tự chuyển người khác không?

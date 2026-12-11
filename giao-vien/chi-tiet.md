@@ -1,64 +1,66 @@
 ---
-title: "Hồ sơ giáo viên"
-description: "Xem chuyên môn, các lớp đang phụ trách và lịch dạy trong tuần của một giáo viên, sửa hồ sơ khi cần."
+title: "Chi tiết giáo viên"
+description: "Xem một giáo viên hay trợ giảng đang dạy lớp nào, lịch dạy trong tuần và các lớp đã qua."
 roles: [Quản trị viên, Quản lý chi nhánh, Quản lý]
 order: 90
 ---
 
-# Hồ sơ giáo viên
+# Chi tiết giáo viên
 
-Trang này tóm tắt một giáo viên: ai, dạy môn gì, đang phụ trách lớp nào, mỗi tuần dạy vào lúc nào.
+Trang này tóm tắt một giáo viên hoặc trợ giảng: đang dạy lớp nào, mỗi tuần dạy vào lúc nào, trước đây đã dạy lớp nào. Trang chỉ để xem. Hồ sơ, lương và hợp đồng sửa ở [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md).
 
-## Mở hồ sơ
+## Mở trang chi tiết
 
 ::: steps
 1. Vào **Giáo viên**.
-2. Bấm **Chi tiết** ở thẻ của giáo viên cần xem. Trang **Chi tiết giáo viên** mở ra.
+2. Bấm **Chi tiết** ở dòng của người cần xem.
 :::
 
-Đầu trang có thẻ thông tin chung (tên, email, cơ sở, ngày **Gia nhập**, trạng thái **Đang hoạt động** hoặc **Không hoạt động**) và bốn số: **Tổng lớp**, **Lớp đang dạy**, **Tổng học sinh**, **Kinh nghiệm**. Phần **Thông tin chuyên môn** hiện **Chuyên môn** (các môn giáo viên dạy). Giáo viên chưa có hồ sơ chuyên môn thì cả phần này không hiện. Muốn bổ sung, bấm **Chỉnh sửa** (xem bên dưới, nút này chỉ hiện với Quản trị viên và Quản lý chi nhánh).
+Đầu trang ghi họ tên, vai, cơ sở, mã nhân viên, nhãn **Đang làm** hoặc **Đã nghỉ**, và ba số: **Lớp đang dạy**, **Học sinh** (tổng học sinh của các lớp đang dạy) và **Buổi mỗi tuần**.
 
-![Trang Chi tiết giáo viên với bốn số Tổng lớp, Lớp đang dạy, Tổng học sinh, Kinh nghiệm và hai tab Lớp học, Lịch dạy](../assets/screenshots/giao-vien-chi-tiet.webp)
+Khung thông tin bên dưới có **Số điện thoại**, **Email**, **Cơ sở**, **Mã nhân viên**, **Chức vụ**, **Loại hình** (Toàn thời gian, Bán thời gian hoặc Hợp đồng) và **Có tài khoản từ**. Hai dòng **Chuyên môn**, **Kinh nghiệm** chỉ hiện khi hồ sơ đã có sẵn thông tin này.
 
-Hai tab bên dưới:
+![Trang chi tiết giáo viên với ba số và các tab Lớp đang dạy, Lịch tuần](../assets/screenshots/giao-vien-chi-tiet.webp)
 
-- **Lớp học**: mục **Lớp học đang phụ trách**. Mỗi lớp ghi vai của giáo viên (**Giáo viên chính** hoặc **Trợ giảng**) và có nút **Chi tiết lớp**, **Danh sách học sinh**.
-- **Lịch dạy**: mục **Lịch dạy trong tuần**, gom các buổi của mọi lớp theo từng thứ.
+Hai nút ở đầu trang:
 
-Nếu giáo viên chưa được phân lớp nào, trang ghi "Chưa có giáo viên được phân công lớp học nào".
+- **Lịch dạy**: mở [thời khóa biểu](../lop-hoc/lich-day.md) thật của tuần, đã lọc theo người này.
+- **Hồ sơ nhân viên**: mở hồ sơ của người này ở khu Nhân sự để sửa thông tin, lương, hợp đồng. Nút chỉ hiện với Quản trị viên và Quản lý chi nhánh, và khi người này đã có hồ sơ nhân viên.
 
-## Sửa hồ sơ
+## Ba tab bên dưới
 
-::: steps
-1. Ở đầu trang, bấm **Chỉnh sửa**. Hộp **Chỉnh sửa thông tin giảng viên** mở ra.
-2. Sửa **Họ và tên** và **Email** (bắt buộc), **Số điện thoại**, **Cơ sở**, **Chuyên môn**, **Kinh nghiệm (năm)**, **Loại hợp đồng** (**Toàn thời gian**, **Bán thời gian** hoặc **Hợp đồng**), **Lương (VNĐ)**.
-3. Bấm **Cập nhật**. Hệ thống báo "Cập nhật giảng viên thành công".
-:::
+- **Lớp đang dạy**: mỗi lớp một thẻ, ghi tên lớp, môn, mã lớp, vai của người này trong lớp (**Giáo viên chính**, **Trợ giảng** hoặc **Dạy thay**), lịch từng buổi, số học sinh và ngày bắt đầu dạy. Bấm tên lớp để mở lớp đó.
+- **Lịch tuần**: gom các buổi của mọi lớp đang dạy theo từng thứ, từ Thứ 2 đến Chủ nhật. Lịch lấy từ thời khoá biểu cố định của các lớp đang dạy.
+- **Lớp đã qua**: các lớp đã kết thúc và các lớp người này đã thôi dạy, kèm ngày bắt đầu và ngày thôi. Tab này chỉ hiện khi có ít nhất một lớp như vậy.
 
-Chỉ Quản trị viên và Quản lý chi nhánh thấy nút **Chỉnh sửa** và lưu được thay đổi. Vai **Quản lý** mở được trang này để xem nhưng không có nút **Chỉnh sửa**.
+Người chưa được phân lớp nào thì tab **Lớp đang dạy** ghi "Chưa có lớp đang dạy". Phân công lớp làm ở trang [Chỉnh sửa lớp học](../lop-hoc/chinh-sua.md).
 
-Quản lý chi nhánh chỉ được chọn cơ sở mình quản lý ở ô **Cơ sở**. Chọn cơ sở khác rồi bấm **Cập nhật** thì hệ thống báo "Bạn chỉ được chọn cơ sở mình quản lý. Muốn chuyển giáo viên sang cơ sở khác, nhờ quản trị viên thực hiện." và không lưu. Quản trị viên chuyển được giáo viên sang bất kỳ cơ sở nào.
+## Sửa hồ sơ giáo viên
 
-Hộp này không có ô bằng cấp hay chứng chỉ. Chứng chỉ của giáo viên ghi ở hồ sơ nhân sự: vào **Quản lý HR → Nhân viên**, mở hồ sơ người đó, thẻ **Thưởng/CC**, mục **Chứng chỉ & Đào tạo** (xem [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md)).
+Trang này không còn nút **Chỉnh sửa**. Muốn đổi họ tên, số điện thoại, cơ sở, chức vụ, loại hình làm việc, lương hay hợp đồng, bấm **Hồ sơ nhân viên** ở đầu trang, hoặc vào **Quản lý HR → Nhân viên** và mở hồ sơ người đó. Xem [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md).
 
-::: warning Lưu ý
-Họ tên, email, số điện thoại và cơ sở sửa ở đây được cập nhật sang hồ sơ nhân sự. Còn **Loại hợp đồng** và **Lương (VNĐ)** chỉ lưu trong hồ sơ giáo viên, không đổi lương cơ bản, loại hình làm việc hay trạng thái dùng để tính phiếu lương. Muốn đổi các mục đó, sửa ở [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md).
-:::
+Chứng chỉ của giáo viên cũng ghi ở hồ sơ nhân sự: thẻ **Thưởng/CC**, mục **Chứng chỉ & Đào tạo**.
+
+Vai **Quản lý** xem được trang này nhưng không vào được khu Nhân sự. Cần sửa hồ sơ thì nhờ Quản trị viên hoặc Quản lý chi nhánh.
 
 ## Khi giáo viên nghỉ việc
 
-Việc cho nghỉ việc làm ở hồ sơ nhân sự, xem [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md). Khi chuyển hồ sơ sang **Đã nghỉ việc**, tài khoản bị khoá đăng nhập và hệ thống tự gỡ giáo viên khỏi các lớp đang dạy. Phân công được đóng lại chứ không xoá, nên các buổi đã dạy trước ngày nghỉ vẫn được tính lương như cũ. Giáo viên quay lại làm thì lớp cũ không tự gắn lại, bạn xếp lớp bằng tay.
+Việc cho nghỉ việc làm ở hồ sơ nhân sự, xem [Danh sách nhân viên](../nhan-su/danh-sach-nhan-vien.md). Khi chuyển hồ sơ sang **Đã nghỉ việc**, tài khoản bị khoá đăng nhập và hệ thống tự gỡ giáo viên khỏi các lớp đang dạy. Phân công được đóng lại chứ không xoá, nên các buổi đã dạy trước ngày nghỉ vẫn được tính lương như cũ, và các lớp đó chuyển sang tab **Lớp đã qua**. Giáo viên quay lại làm thì lớp cũ không tự gắn lại, bạn xếp lớp bằng tay.
 
 ::: tip Mẹo
-Nên giao lớp cho giáo viên mới để phụ huynh thấy đúng người dạy. Vào tab **Lớp học** của hồ sơ này, mở từng lớp bằng **Chi tiết lớp**, rồi chọn giáo viên mới ở trang [Chỉnh sửa lớp học](../lop-hoc/chinh-sua.md). Nhớ điền **Ngày nhận lớp** để lương hai giáo viên chia đúng ngày. Khi cho nghỉ việc, điền ngày làm việc cuối cùng thật vào ô **Ngày kết thúc** của hồ sơ nhân sự, trong cùng lần lưu với việc đổi trạng thái.
+Trước khi cho nghỉ việc, mở tab **Lớp đang dạy** và ghi lại các lớp của người đó. Sau đó mở từng lớp, chọn giáo viên mới ở trang [Chỉnh sửa lớp học](../lop-hoc/chinh-sua.md) để phụ huynh thấy đúng người dạy. Nhớ điền **Ngày nhận lớp** để lương hai giáo viên chia đúng ngày. Khi cho nghỉ việc, điền ngày làm việc cuối cùng thật vào ô **Ngày kết thúc** của hồ sơ nhân sự, trong cùng lần lưu với việc đổi trạng thái.
 :::
 
 ## Câu hỏi thường gặp
 
-::: details Muốn xem giáo viên dạy gì tuần này, có lịch đầy đủ hơn không?
-Có. Quay lại **Giáo viên** và bấm **Lịch dạy**, bạn sẽ thấy [thời khóa biểu](../lop-hoc/lich-day.md) thật của tuần, gồm cả buổi dạy thay và buổi bù.
+::: details Lịch tuần ở đây khác gì nút Lịch dạy?
+Tab **Lịch tuần** là lịch cố định theo thời khoá biểu của các lớp. Nút **Lịch dạy** mở [thời khóa biểu](../lop-hoc/lich-day.md) thật của tuần, gồm cả buổi dạy thay và buổi bù.
 :::
 
 ::: details Sao tôi không thấy lương giáo viên?
-Lương và giấy tờ cá nhân chỉ dành cho Quản trị viên và Quản lý chi nhánh.
+Trang này không hiện lương. Lương và giấy tờ cá nhân nằm ở hồ sơ nhân sự, chỉ Quản trị viên và Quản lý chi nhánh xem được.
+:::
+
+::: details Mở chi tiết báo không tìm thấy giáo viên?
+Người đó thuộc cơ sở khác với cơ sở bạn quản lý, hoặc tài khoản không mang vai Giáo viên hay Trợ giảng.
 :::
