@@ -75,7 +75,8 @@ Phần cấu hình nằm ở **Tích hợp → Zalo → Zalo cá nhân** (chỉ 
 - Quản lý và Lễ tân chỉ thấy mục này khi đã được cấp quyền: Quản trị viên hoặc Quản lý chi nhánh bấm **Chia sẻ** trên thẻ nick ở **Tích hợp → Zalo → Zalo cá nhân**, tick **Bật chia sẻ**, tick tên người đó rồi bấm **Lưu cấu hình chia sẻ**. Người tự liên kết nick ở **Zalo của tôi** cũng thấy mục này, nhưng chỉ với nick của mình. Được cấp xong thì tải lại trang để thấy mục.
 - Kế toán chỉ thấy mục này khi đã được **Chia sẻ** ít nhất một nick. Khi vào được, Kế toán xem hội thoại của nick được chia sẻ và các hội thoại đã gắn nhãn hoá đơn.
 - Chưa được cấp mà mở trang thì màn hình báo **Bạn chưa được cấp quyền dùng Chat Zalo**.
-- Giáo viên, Trợ giảng, Nhân sự, Phụ huynh không dùng được hộp thư. Giáo viên và Trợ giảng chỉ liên kết nick của chính mình ở [Zalo của tôi](zalo-cua-toi.md).
+- Giáo viên và Trợ giảng chỉ thấy mục này khi đã được **Chia sẻ** ít nhất một nick, và chỉ xem được hội thoại của nick đó. Họ đọc và trả lời tin như Lễ tân, nhưng không giao hội thoại, không gắn nhãn, không gửi hàng loạt, không gửi thẻ ngân hàng hay hoá đơn. Nick riêng họ tự liên kết ở [Zalo của tôi](zalo-cua-toi.md) vẫn chỉ để gửi.
+- Nhân sự, Phụ huynh không dùng được hộp thư.
 
 ## Câu hỏi thường gặp
 

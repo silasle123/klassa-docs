@@ -44,7 +44,7 @@ Có thể ai đó đã mở Zalo Web bằng cùng số. Bấm **Quét QR** hoặ
 :::
 
 ::: details Tôi có xem được tin phụ huynh nhắn đến không?
-Trang này chỉ để liên kết nick. Tin phụ huynh nhắn đến nằm ở hộp thư **Chat Zalo**: Quản trị viên và Quản lý chi nhánh luôn dùng được. Quản lý và Lễ tân thấy hộp thư với nick mình đã liên kết ở đây hoặc nick được **Chia sẻ** cho mình. Giáo viên và Trợ giảng không dùng hộp thư. Xem [Chat Zalo với phụ huynh](zalo.md).
+Trang này chỉ để liên kết nick. Tin phụ huynh nhắn đến nằm ở hộp thư **Chat Zalo**: Quản trị viên và Quản lý chi nhánh luôn dùng được. Quản lý và Lễ tân thấy hộp thư với nick mình đã liên kết ở đây hoặc nick được **Chia sẻ** cho mình. Giáo viên và Trợ giảng dùng hộp thư khi được **Chia sẻ** một nick của trung tâm; nick riêng liên kết ở trang này vẫn chỉ để gửi. Xem [Chat Zalo với phụ huynh](zalo.md).
 :::
 
 ::: details Nick đã liên kết dùng để làm gì?

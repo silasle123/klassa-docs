@@ -52,7 +52,7 @@ Nếu tin phụ huynh không về, hoặc tin không gửi đi được, việc 
 ## Các nút trên thẻ nick
 
 - **Quét QR** (hoặc **Login lại** khi nick đang hoạt động): đăng nhập lại bằng mã QR.
-- **Chia sẻ**: cho nhiều nhân viên dùng chung một nick. Tick **Bật chia sẻ**, chọn người rồi bấm **Lưu cấu hình chia sẻ**. Quản trị viên và Quản lý chi nhánh luôn có quyền. Danh sách chọn không có Giáo viên, Trợ giảng, Nhân sự, Phụ huynh.
+- **Chia sẻ**: cho nhiều nhân viên dùng chung một nick. Tick **Bật chia sẻ**, chọn người rồi bấm **Lưu cấu hình chia sẻ**. Quản trị viên và Quản lý chi nhánh luôn có quyền. Danh sách chọn gồm Quản lý chi nhánh, Quản lý, Lễ tân, Kế toán, Giáo viên, Trợ giảng; không có Nhân sự, Phụ huynh. Người được tick đọc và trả lời được mọi hội thoại của nick đó, nên chỉ tick người cần dùng.
 - **Profile** (chỉ khi nick đang hoạt động): đổi tên hiển thị, bio, ảnh đại diện và chế độ hiển thị online.
 - **Đăng xuất**: thoát phiên, có thể quét QR lại sau.
 - Biểu tượng thùng rác: xoá nick khỏi hệ thống. Tài khoản Zalo thật của bạn không bị ảnh hưởng.
@@ -77,7 +77,7 @@ Nếu tin phụ huynh không về, hoặc tin không gửi đi được, việc 
 - Quản trị viên, Quản lý chi nhánh: cấu hình ở **Tích hợp** và chat ở **Chat Zalo**.
 - Quản lý, Lễ tân: chỉ chat ở **Chat Zalo** với nick được **Chia sẻ** cho mình, hoặc nick tự liên kết ở **Zalo của tôi**. Chưa có nick nào thì không thấy mục **Chat Zalo**.
 - Kế toán: phải được **Chia sẻ** ít nhất một nick mới vào được **Chat Zalo**. Khi vào được, Kế toán thấy hội thoại của nick được chia sẻ và các hội thoại gắn nhãn hoá đơn.
-- Giáo viên và Trợ giảng: không vào hộp thư, chỉ liên kết nick riêng ở [Zalo của tôi](../tin-nhan/zalo-cua-toi.md).
+- Giáo viên và Trợ giảng: vào được **Chat Zalo** khi được **Chia sẻ** ít nhất một nick, và chỉ thấy hội thoại của nick đó. Bỏ tick là hết quyền. Nick riêng liên kết ở [Zalo của tôi](../tin-nhan/zalo-cua-toi.md) vẫn chỉ để gửi, không mở hộp thư.
 - Nhân sự và Phụ huynh: không dùng.
 
 ## Câu hỏi thường gặp
