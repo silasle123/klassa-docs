@@ -73,7 +73,7 @@ Khối nào bạn không có quyền thì không hiện. Chỉ Quản trị viê
 - **Phiếu quá hạn theo số ngày**.
 - **Ghi danh chưa xuất phiếu**.
 - **Tiền vào hôm nay**.
-- Các ô số **Phiếu chưa thanh toán**, **Thu 3 tháng gần nhất**, **Lượt ghi danh đang học**.
+- Các ô số **Phiếu chưa thanh toán**, **Thu 3 tháng gần nhất**, **Lượt ghi danh đang học**. Ô **Phiếu chưa thanh toán** đếm hoá đơn của tháng hiện tại; dòng nhỏ bên dưới ghi số hoá đơn chưa thanh toán của các tháng khác.
 
 ![Trang chủ kế toán với Tiền thu cộng dồn tháng và Phiếu quá hạn theo số ngày](../assets/screenshots/trang-chu-ke-toan.webp)
 

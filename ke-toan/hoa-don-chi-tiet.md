@@ -1,7 +1,7 @@
 ---
 title: "Hoá đơn chi tiết"
 description: "Tìm, xem, sửa, thu tiền, chốt thoả thuận và xoá hoá đơn học phí ở trang Quản lý Hoá đơn."
-roles: [Quản trị viên, Quản lý chi nhánh, Kế toán]
+roles: [Quản trị viên, Quản lý chi nhánh, Kế toán, Quản lý]
 order: 20
 ---
 
@@ -10,6 +10,8 @@ order: 20
 Trang này là nơi bạn tra từng hoá đơn học phí: ai đã đóng, ai còn nợ, số tiền gồm những khoản nào. Bạn cũng sửa hoá đơn, ghi nhận thu tiền và xử lý các ca đặc biệt tại đây.
 
 Cách tạo hoá đơn hàng loạt và cách gửi hoá đơn cho phụ huynh xem ở [Tạo hoá đơn](../hoc-phi/tao-hoa-don.md) và [Gửi hoá đơn qua Zalo](../hoc-phi/gui-hoa-don-zalo.md).
+
+Vai **Quản lý** mở trang này bằng mục **Hoá đơn chi tiết** trên thanh chức năng để xem hoá đơn của cơ sở mình, gửi hoá đơn cho phụ huynh (Zalo, email, ứng dụng) và đánh dấu đã gửi. Vai này không tạo, sửa, xoá hoá đơn, không ghi nhận thu tiền và không có ô **Tổng giá trị**.
 
 ## Tìm hoá đơn
 

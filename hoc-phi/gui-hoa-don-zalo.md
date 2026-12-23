@@ -1,7 +1,7 @@
 ---
 title: "Gửi hoá đơn qua Zalo"
 description: "Gửi ảnh hoá đơn kèm mã QR cho phụ huynh theo khối, xem ai bị bỏ qua và tra lại lịch sử từng đợt gửi."
-roles: [Quản trị viên, Quản lý chi nhánh, Kế toán]
+roles: [Quản trị viên, Quản lý chi nhánh, Kế toán, Quản lý]
 order: 40
 ---
 
@@ -10,6 +10,8 @@ order: 40
 Sau khi soát hoá đơn xong, bạn gửi cho phụ huynh qua Zalo: một học sinh, nhiều học sinh đã chọn, hoặc cả một đến nhiều khối trong một lượt. Ảnh hoá đơn đã kèm mã QR chuyển khoản khi còn nợ, phụ huynh quét là trả được.
 
 Trước khi gửi, trung tâm cần kết nối Zalo. Xem [Zalo cá nhân](../tich-hop/zalo-ca-nhan.md) và [Zalo OA](../tich-hop/zalo-oa.md).
+
+Vai **Quản lý** gửi được hoá đơn của cơ sở mình bằng nick gửi mặc định của trung tâm, kể cả khi chưa được chia sẻ nick đó. Vai này chỉ gửi hoá đơn qua nick, không đọc được Chat Zalo của nick.
 
 ## Ba chỗ để bắt đầu gửi
 
