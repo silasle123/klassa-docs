@@ -122,7 +122,9 @@ Một số Lễ tân được quản lý xếp làm trợ giảng ở vài lớp
 
 Bạn làm thêm ca tối trong cùng ngày thì quay lại trang này và bấm **Chấm công vào ca tiếp**.
 
-Quên chấm công ra thì mở **Cổng nhân viên → Chấm công của tôi**, bấm **Tôi quên chấm ra**, chọn giờ bạn thật sự ra về, ghi lý do rồi bấm **Gửi giờ ra**. Giờ ra chờ quản lý duyệt, sau đó bạn chấm vào ca tiếp được ngay.
+Quên chấm công ra thì mở **Cổng nhân viên → Chấm công của tôi**. Ở thẻ của ca chưa có giờ ra, bấm nút có sẵn giờ hết ca, ví dụ **Gửi giờ ra 17:30**, hoặc bấm **Sửa giờ** nếu bạn về giờ khác. Đang trong ca mà chưa thấy thẻ thì bấm **Tôi quên chấm ra**, chọn giờ bạn thật sự ra về, ghi lý do rồi bấm **Gửi giờ ra**. Gửi xong bạn chấm vào ca tiếp được ngay, còn giờ ra chờ quản lý duyệt. Chi tiết ở [Chấm công của tôi](../cong-nhan-vien/cham-cong.md).
+
+Với ca đã chốt, hệ thống nhắc bạn khi quên chấm vào hoặc chấm ra trong ngày, và nhắc lại lúc 8h10 sáng hôm sau nếu ca vẫn còn thiếu.
 
 ## Cuối tháng
 

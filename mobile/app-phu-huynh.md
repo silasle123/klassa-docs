@@ -39,6 +39,16 @@ Phụ huynh không có thẻ **Chat** và **Trợ lý AI**. Chuông thông báo 
 
 Các ô **Đăng ký thêm môn học**, **Góp ý** và **Đánh giá thầy cô** mặc định tắt. Khi trung tâm chưa bật, ô không hiện ở **Trang chủ**. Cách bật xem [Tuỳ chỉnh và bật tắt Cổng Phụ huynh](../cong-phu-huynh/cai-dat-cong.md).
 
+## Đọc nhận xét buổi học
+
+::: steps
+1. Ở **Trang chủ**, chạm ô **Nhận xét**. Nếu buổi học hôm nay của con vừa có lời nhận xét, khung **NHẬN XÉT MỚI** hiện ngay ở **Trang chủ**, chạm **Đọc hết** để mở.
+2. Nếu nhiều con cùng có nhận xét, chọn **Tất cả** hoặc từng em ở hàng chọn con.
+3. Đọc từng buổi: số sao, **Nhận xét chung**, **Điểm mạnh**, **Cần cải thiện**, **Bài tập về nhà** và **Ảnh minh chứng**. Chạm vào ảnh để xem to.
+:::
+
+Màn này hiện 50 nhận xét gần nhất, kéo xuống để tải lại. Phần nào chưa được ghi hoặc chưa chấm sao thì không hiện. Điểm trung bình các tiêu chí của con xem trên web, ở [Nhận xét buổi học](../cong-phu-huynh/diem-so.md).
+
 ## Xem học phí và chuyển khoản
 
 ::: steps

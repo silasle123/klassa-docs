@@ -41,7 +41,7 @@ Không thêm dòng nào thì mọi ca theo giờ chung. Khi nhiều dòng cùng 
 
 - **Điểm trực**: thêm các điểm như "CS2 - Cơ sở 2" bằng **+ Thêm điểm trực** (mã và tên). Điểm trực tách riêng khỏi cơ sở của hệ thống, chỉ để biết ai ngồi ở đâu.
 - **Hạn chót đăng ký hàng tháng**: nhập ngày để hệ thống tự khoá đăng ký lúc 0h ngày đó của tháng trước. Để 0 là tắt, quản lý tự bấm khoá.
-- **Nhắc lễ tân quên chấm công**: 8h10 sáng mỗi ngày, ai có ca đã chốt hôm qua mà không thấy chấm công sẽ nhận thông báo để báo quản lý bổ sung. Chỉ nhắc, không tự ghi công hay đánh vắng.
+- **Nhắc lễ tân quên chấm công**: ô này bật sẵn. Trong ngày, lễ tân có ca đã chốt được nhắc khi vào ca 10 phút mà chưa chấm vào, hoặc hết ca 15 phút mà chưa chấm ra. 8h10 sáng hôm sau, ai còn thiếu chấm công ca hôm qua nhận thêm một thông báo: thiếu giờ ra thì tự gửi giờ ra chờ duyệt, không có lượt chấm nào thì nhờ quản lý xác nhận có mặt. Chỉ nhắc, không tự ghi công hay đánh vắng. Ô này dùng chung với lời nhắc giáo viên điểm danh và nhắc trợ giảng bấm **Có mặt**, nên bỏ tích là tắt hết. Đổi xong bấm **Lưu điểm trực & danh sách**.
 - **Ai được đăng ký ca và trực ở đâu**: danh sách gồm mọi tài khoản vai trò Lễ tân và những người đã bật ô **Đăng ký ca lễ tân** trong hồ sơ nhân viên. Mỗi người có một **Điểm trực mặc định** để gợi ý.
 
 ### Người được xếp và quản lý ca lễ tân
@@ -70,7 +70,7 @@ Màu nền giúp bạn thấy việc cần làm: ô nền vàng có nhiều ngư
 4. Bấm vào mã điểm trực cạnh tên để đổi điểm trực của người đó.
 :::
 
-Bạn cũng đánh dấu vắng cho một ca đã xếp: hệ thống tự suy ra vắng khi không thấy chấm công trong khung giờ ca (hiện **Vắng?**), còn bạn xác nhận thì thành **Vắng**. Ca vắng không tính vào tiền dự kiến.
+Bạn cũng đánh dấu vắng cho một ca đã xếp: hệ thống tự suy ra vắng khi ca đã hết mà không thấy lượt chấm công nào của ca đó (hiện **Vắng?**), còn bạn xác nhận thì thành **Vắng**. Người đang trực, hoặc đã chấm vào mà quên chấm ra, không bị coi là vắng. Ca vắng không tính vào tiền dự kiến.
 
 ## Khoá đăng ký, chốt và công bố
 

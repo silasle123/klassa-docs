@@ -33,7 +33,7 @@ Ba việc này làm theo nhịp riêng, không cần chờ cuối tháng. Làm �
 
 ### Việc 1: Viết nhận xét sau mỗi buổi
 
-Sau khi điểm danh xong, bấm **Nhận xét** ở dòng của buổi để viết cho từng em (làm từng bước ở [Bước 10](10-diem-danh-buoi-dau.md)). Lưu xong, phụ huynh nhận thông báo "Nhận xét buổi học mới". Xem lại nhận xét đã viết ở **Nhận xét buổi học** (Quản lý trở lên) hoặc **Nhận xét lớp tôi** (giáo viên, trợ giảng, lễ tân kiêm trợ giảng). Chi tiết: [Nhận xét buổi học](../diem-danh/nhan-xet-buoi-hoc.md).
+Sau khi điểm danh xong, bấm **Nhận xét** ở dòng của buổi để viết cho từng em (làm từng bước ở [Bước 10](10-diem-danh-buoi-dau.md)). Lưu nhận xét mới xong, phụ huynh có tài khoản đã duyệt nhận thông báo "Nhận xét buổi học mới". Sửa lại trong vòng 30 phút sau đó thì phụ huynh không nhận thêm thông báo, nhưng mở ra vẫn thấy nội dung mới nhất. Xem lại nhận xét đã viết ở **Nhận xét buổi học** (Quản lý trở lên) hoặc **Nhận xét lớp tôi** (giáo viên, trợ giảng, lễ tân kiêm trợ giảng). Chi tiết: [Nhận xét buổi học](../diem-danh/nhan-xet-buoi-hoc.md).
 
 Nhận xét buổi chỉ làm gợi ý cho phiếu tháng (hệ thống lấy tối đa 3 nhận xét gần nhất làm câu nháp). Bạn vẫn đọc và sửa lại khi lập phiếu.
 

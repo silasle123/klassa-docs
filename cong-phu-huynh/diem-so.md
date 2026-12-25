@@ -39,11 +39,13 @@ Mỗi bài có nhãn **Kiểm tra** hoặc **Bài tập về nhà**. Điểm đ�
 ::: steps
 1. Vào **Nhận xét buổi học**.
 2. Chọn em ở ô **Học sinh** nếu có nhiều con.
-3. Đầu trang, mỗi em có thẻ tổng hợp điểm trung bình **Hăng hái** và **Hiểu bài** trên thang 5, kèm số nhận xét.
-4. Danh sách bên dưới ghi từng buổi: lớp, ngày, giờ, giáo viên, đánh giá bằng sao ở ba tiêu chí **Hăng hái**, **Hiểu bài**, **Tập trung**, phần **Bài tập về nhà**, **Nhận xét chung** và **Ảnh minh chứng** nếu giáo viên có đính.
+3. Đầu trang, mỗi em có thẻ tổng hợp điểm trung bình **Hăng hái**, **Hiểu bài** và **Tập trung** trên thang 5, kèm số nhận xét. Có thêm **Ý thức** nếu con đã được chấm tiêu chí này.
+4. Danh sách bên dưới ghi từng buổi: lớp, ngày, giờ, **Người nhận xét** (giáo viên hoặc trợ giảng), đánh giá bằng sao ở các tiêu chí **Hăng hái**, **Hiểu bài**, **Tập trung**, **Ý thức**, phần **Bài tập về nhà**, **Nhận xét chung**, **Điểm mạnh**, **Cần cải thiện** và **Ảnh minh chứng** nếu có đính. Phần nào để trống thì không hiện.
 :::
 
-Nếu giáo viên chưa đánh giá một tiêu chí, ô đó ghi **Chưa đánh giá**.
+Chấm sao không bắt buộc, nên có buổi chỉ có lời nhận xét. Buổi có chấm sao mà còn thiếu **Hăng hái**, **Hiểu bài** hoặc **Tập trung** thì tiêu chí thiếu ghi **Chưa đánh giá**. Trang hiện 50 nhận xét gần nhất. Nếu có nhiều con, chọn từng em để xem 50 nhận xét gần nhất của riêng em đó.
+
+Khi con có nhận xét mới, tài khoản phụ huynh đã được duyệt nhận thông báo **Nhận xét buổi học mới**. Nếu người viết sửa lại nhận xét sau đó, bạn có thể nhận thêm thông báo **Cập nhật nhận xét buổi học**. Xem nhận xét trên điện thoại, đọc [App KLASSA dành cho phụ huynh](../mobile/app-phu-huynh.md).
 
 ::: tip Mẹo
 Nhận xét theo buổi là ghi chú nhanh của giáo viên. Bản tổng kết cả tháng nằm ở [Phiếu tháng](ket-qua-thang.md).

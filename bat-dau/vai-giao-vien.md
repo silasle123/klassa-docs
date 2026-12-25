@@ -33,7 +33,7 @@ Vào **Tổng quan**. Trang chủ hiện lời chào và những việc của ri
 - Hai nút đầu trang: **Ca và thu nhập** và **Điểm danh học sinh**.
 - Khung **Tháng này** với số buổi, số lần đã báo có mặt và thu nhập tạm tính.
 - Khung **Lớp hôm nay** để mở điểm danh lớp bạn hỗ trợ.
-- Khung **Việc của bạn** (chỉ nhắc buổi chưa nhận xét) và hai lối tắt **Phiếu lương**, **Nghỉ phép**.
+- Khung **Việc của bạn** (chỉ nhắc buổi chưa nhận xét hoặc còn sót em) và hai lối tắt **Phiếu lương**, **Nghỉ phép**.
 
 Muốn xem lịch cả tuần, vào **Lịch học → Thời khóa biểu**. Xem thêm [Lịch dạy](../lop-hoc/lich-day.md).
 
@@ -56,7 +56,7 @@ Trang **Cổng nhân viên → Ca trợ giảng** liệt kê mọi ca trong thá
 :::
 
 ::: warning Lưu ý
-Người làm bán thời gian được tính lương theo buổi dạy nên không cần chấm công cả ngày. Chỉ giáo viên và trợ giảng làm toàn thời gian mới có thêm thẻ chấm công trên trang chủ, với hai nút **Chấm công vào** và **Chấm công ra**.
+Người làm bán thời gian được tính lương theo buổi dạy nên không cần chấm công cả ngày. Chỉ giáo viên và trợ giảng làm toàn thời gian mới có thêm thẻ chấm công trên trang chủ, với hai nút **Chấm công vào** và **Chấm công ra**. Quên chấm ra thì ca thiếu giờ ra hiện ngay dưới nút chấm công: bấm **Gửi giờ ra** (kèm giờ hết ca) hoặc **Chọn giờ ra** để gửi quản lý duyệt. Xem [Chấm công của tôi](../cong-nhan-vien/cham-cong.md).
 :::
 
 ## Trong buổi học: điểm danh
@@ -80,18 +80,29 @@ Buổi học được ghi nhận khi có người điểm danh. Quên điểm da
 
 Lễ tân sẽ chấm đối chiếu sau buổi học. Nếu lễ tân đã chấm khác bạn, sau khi bấm **Lưu điểm danh** hộp **Phát hiện xung đột điểm danh** hiện ra: bấm **Sửa theo ...** để lấy kết quả của người chấm trước, hoặc **Giữ nguyên ...** để giữ kết quả của bạn và chờ quản lý xem xét. Xem [Điểm danh đối chiếu](../diem-danh/doi-chieu.md). Khi trung tâm bật khoá điểm danh ngược, ngày đã quá hạn bạn không chấm được và cần nhờ Quản trị viên hoặc quản lý chi nhánh. Xem [Điểm danh hằng ngày](../diem-danh/cham-hang-ngay.md).
 
+::: tip Lời nhắc trong giờ dạy
+Khi trung tâm bật nhắc chấm công, bạn nhận thông báo nhắc trong các trường hợp sau. Nếu có gói mở rộng **Nhân sự (HRIS)**, hộp nhắc còn hiện ngay trên màn hình đang mở.
+
+- Giáo viên: lớp đã vào học 10 phút, hoặc đã tan 15 phút, mà bạn chưa điểm danh.
+- Trợ giảng bán thời gian: lớp đã vào học 10 phút, hoặc đã tan 15 phút, mà bạn chưa bấm **Có mặt**.
+
+Lời nhắc chỉ để nhắc, không tự điểm danh hay báo có mặt thay bạn.
+:::
+
 ## Sau buổi học: nhận xét và theo dõi
+
+Lưu điểm danh xong, bấm **Nhận xét buổi này** trên thông báo vừa hiện, hoặc bấm **Nhận xét** ở dòng của buổi trên trang **Điểm danh**. Cả lớp nằm trên một màn: điền chung ở khối **Cho cả lớp**, sửa riêng em nào cần, rồi bấm **Lưu tất cả**. Xem [Nhận xét buổi học](../diem-danh/nhan-xet-buoi-hoc.md).
 
 Khung **Việc của bạn** trên trang chủ nhắc những việc còn tồn:
 
-- **Buổi chưa nhận xét**: số buổi trong 7 ngày qua chưa có nhận xét. Bấm **Viết nhận xét** để mở danh sách.
+- **Buổi chưa nhận xét**: số buổi trong 7 ngày qua chưa có nhận xét. Bấm **Viết nhận xét** để mở danh sách. Khi buổi nào cũng đã có nhận xét mà còn em đi học bị sót, việc này hiện là **Buổi còn sót em**.
 - **Đề chưa nhập điểm** (chỉ giáo viên): đề đã tới ngày kiểm tra mà chưa có kết quả. Bấm **Nhập điểm**.
 - **Đề chưa công bố điểm** (chỉ giáo viên): đã có điểm nhưng phụ huynh chưa thấy. Bấm **Công bố điểm**.
 - **Đơn nghỉ chờ bạn duyệt** (chỉ giáo viên): đơn xin nghỉ của học sinh lớp bạn. Bấm **Duyệt đơn**.
 
 Khung **Học sinh cần để ý** (chỉ giáo viên) liệt kê những em vắng từ 3 buổi trong 30 ngày, để bạn nhắc phụ huynh sớm.
 
-Mục **Nhận xét lớp tôi** ở menu cho bạn xem và viết nhận xét của các lớp mình phụ trách.
+Mục **Nhận xét lớp tôi** ở menu cho bạn xem, sửa và viết thêm nhận xét của các lớp mình phụ trách. Buổi chưa có nhận xét nào thì bấm **Nhận xét còn thiếu** ở đầu trang để tìm.
 
 ## Kiểm tra và công bố điểm
 
@@ -115,7 +126,7 @@ Xem thêm [Bài đánh giá](../hoc-tap/bai-danh-gia.md) và [Công bố điểm
 **Phiếu tháng lớp tôi** là phiếu kết quả học tập tháng của học sinh lớp bạn. Phiếu được chụp lại số liệu ngay lúc tạo, nên hãy làm đúng thứ tự:
 
 ::: steps
-1. Viết hết nhận xét buổi học ở **Nhận xét lớp tôi** và chấm xong bài tập về nhà.
+1. Viết hết nhận xét buổi học (vào **Nhận xét lớp tôi**, bấm **Nhận xét còn thiếu** để tìm buổi chưa viết) và chấm xong bài tập về nhà.
 2. Nhập điểm các đề kiểm tra và bấm **Công bố điểm** (điểm chưa công bố thì phiếu không lấy).
 3. Vào **Phiếu tháng lớp tôi**, chọn **Lớp** và **Tháng**, rồi bấm **Tạo phiếu cả lớp**.
 4. Dùng **Nhập nhanh cả lớp** để bổ sung điểm và nhận xét còn thiếu.

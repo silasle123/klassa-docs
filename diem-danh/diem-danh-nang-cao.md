@@ -15,10 +15,10 @@ Trong nhóm này, các mục sau dùng được:
 - **Gamification** (bảng xếp hạng)
 - **Phần thưởng & Đổi quà**
 - **Thẻ Năng Lực**
-- **Cài đặt** (phần Gamification)
+- **Cài đặt** (phần Gamification, chỉ Quản trị viên thấy trong menu)
 
 ::: warning Lưu ý
-Mục **Thao tác hàng loạt** và **Xác minh Media** chưa vận hành được trọn vẹn, nên chưa dùng. **Thao tác hàng loạt** chỉ hiện với Quản trị viên, Quản lý chi nhánh và Quản lý. **Xác minh Media** hiện với ba vai đó cùng Giáo viên và Trợ giảng, còn Lễ tân không thấy mục này. Các tab **Media Verification**, **Xung đột**, **Bulk Operations** trong trang **Cài đặt** cũng chưa có tác dụng thực tế.
+Mục **Xác minh Media** chưa vận hành được trọn vẹn, nên chưa dùng. Mục này hiện với Quản trị viên, Quản lý chi nhánh, Quản lý, Giáo viên và Trợ giảng, còn Lễ tân không thấy. Các tab **Media Verification**, **Xung đột**, **Bulk Operations** trong trang **Cài đặt** cũng chưa có tác dụng thực tế.
 :::
 
 ## Giải quyết xung đột điểm danh
@@ -55,7 +55,7 @@ Giáo viên và trợ giảng cũng xử lý được chỗ lệch ngay trên tr
 
 Gamification biến việc đi học đều thành điểm tích luỹ. Học sinh có mặt thì được cộng điểm, vắng hoặc đi trễ thì bị trừ. Điểm là căn cứ để xếp hạng, nhận huy hiệu và đổi quà.
 
-Tính năng này **mặc định tắt**. Quản trị viên, Quản lý chi nhánh hoặc Quản lý bật theo từng cơ sở (hoặc riêng từng lớp).
+Tính năng này **mặc định tắt**. Quản trị viên bật theo từng cơ sở (hoặc riêng từng lớp).
 
 ::: steps
 1. Vào **Điểm danh → Nâng cao → Cài đặt**.
@@ -108,7 +108,7 @@ Vào **Điểm danh → Nâng cao → Gamification**, trang **Bảng xếp hạn
 - Ba học sinh đứng đầu được làm nổi bật, các em còn lại xếp theo trang (**Trang trước**, **Trang sau**).
 - Quản trị viên, Quản lý chi nhánh và Quản lý có thêm nút **Làm mới** để tính lại bảng ngay, cùng đường tắt sang **Phần thưởng & Đổi quà** và **Thẻ Năng Lực**.
 
-Nếu tính năng chưa bật, trang hiện thông báo "Tính năng Gamification đang tắt". Người có quyền thấy nút **Mở trang Cài đặt để bật**, người khác được nhắc liên hệ quản trị viên.
+Nếu tính năng chưa bật, trang hiện thông báo "Tính năng Gamification đang tắt". Quản trị viên, Quản lý chi nhánh và Quản lý thấy nút **Mở trang Cài đặt để bật**, người khác được nhắc liên hệ quản trị viên. Quản lý chi nhánh và Quản lý chỉ lưu được cấu hình khi đã được cấp quyền. Chưa có quyền thì nhờ Quản trị viên bật.
 
 ## Tạo phần thưởng và duyệt đổi quà
 
@@ -175,7 +175,7 @@ Xoá một thẻ trong lịch sử sẽ làm link cũ của thẻ đó không c�
 ## Câu hỏi thường gặp
 
 ::: details Giáo viên có vào được các trang Nâng cao không?
-Menu hiện nhóm **Nâng cao** cho giáo viên, trợ giảng và lễ tân. Lễ tân chỉ thấy **Gamification** (bảng xếp hạng). Giáo viên và Trợ giảng thấy **Gamification** và **Xác minh Media**. **Đối chiếu xung đột**, **Thao tác hàng loạt**, phần thưởng, thẻ năng lực và cài đặt chỉ dành cho quản lý.
+Menu hiện nhóm **Nâng cao** cho giáo viên, trợ giảng và lễ tân. Lễ tân chỉ thấy **Gamification** (bảng xếp hạng). Giáo viên và Trợ giảng thấy **Gamification** và **Xác minh Media**. **Đối chiếu xung đột**, **Phần thưởng & Đổi quà** và **Thẻ Năng Lực** chỉ dành cho Quản trị viên, Quản lý chi nhánh và Quản lý. **Cài đặt** chỉ Quản trị viên thấy trong menu.
 :::
 
 ::: details Bật Gamification xong mà bảng xếp hạng trống?

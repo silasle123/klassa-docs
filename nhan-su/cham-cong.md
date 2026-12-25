@@ -19,7 +19,7 @@ Sáu ô số ở đầu trang cho biết **Tổng nhân viên**, **Có mặt**, 
 
 Bảng có các cột **Mã NV**, **Họ tên**, **Chức vụ**, **Giờ vào**, **Giờ ra**, **Giờ làm**, **Phương thức**, **Trạng thái**, **Ghi chú**. Cột **Phương thức** cho biết lần chấm là **Thủ công**, **Vân tay** hay chấm bằng WiFi hoặc GPS. Nhãn **Chỉ GPS** nghĩa là lần chấm đó chỉ có định vị, không nối được WiFi của trung tâm.
 
-Giáo viên và trợ giảng không bấm giờ vào ra, nên cột **Trạng thái** của họ hiện số buổi dạy, số ca trợ giảng hoặc ca trực lễ tân trong ngày, ví dụ **Dạy 2 buổi**. Muốn xem cả tháng và cả bốn nhóm nhân sự trên một bảng, bấm **Bảng công tháng** (xem [Bảng công tháng](bang-cong-thang.md)).
+Giáo viên và trợ giảng bán thời gian thường không bấm giờ vào ra, nên cột **Trạng thái** của họ hiện số buổi dạy, số ca trợ giảng hoặc ca trực lễ tân trong ngày, ví dụ **Dạy 2 buổi**. Giáo viên và trợ giảng toàn thời gian chấm vào, chấm ra như nhân viên khác. Muốn xem cả tháng và cả bốn nhóm nhân sự trên một bảng, bấm **Bảng công tháng** (xem [Bảng công tháng](bang-cong-thang.md)).
 
 Dùng bộ lọc **Ngày**, **Nhân viên**, **Nhóm nhân sự** (**Giáo viên**, **Trợ giảng**, **Lễ tân / Tư vấn**, **Văn phòng**) và **Trạng thái** để thu hẹp danh sách.
 
@@ -49,16 +49,20 @@ Khi nhân viên là trợ giảng có ca trong ngày, hộp hiện thêm mục *
 
 ## Duyệt chấm công
 
-Một số lần chấm công hệ thống không xác thực được vị trí: WiFi hỏng, định vị lỗi, đi công tác, dạy ở cơ sở khác, hoặc nhân viên quên chấm ra và tự khai giờ ra. Những lần này chờ bạn duyệt.
+Một số lần chấm công hệ thống không xác thực được vị trí: WiFi hỏng, định vị lỗi, đi công tác, dạy ở cơ sở khác. Cũng có khi nhân viên quên chấm ra và tự khai giờ ra. Những lần này chờ bạn duyệt.
 
 ::: steps
 1. Bấm **Duyệt chấm công** ở đầu trang.
-2. Chọn tab **Chờ duyệt**. Mỗi thẻ cho biết ai chấm, lúc nào, lý do nhân viên ghi, và bằng chứng như cách khu vực chấm công bao xa hoặc mạng đang dùng. Thẻ ghi rõ nếu máy báo vị trí giả lập.
+2. Chọn tab **Chờ duyệt**. Mỗi thẻ cho biết ai chấm, lúc nào, lý do nhân viên ghi, và bằng chứng như cách khu vực chấm công bao xa hoặc mạng đang dùng. Thẻ ghi rõ nếu máy báo vị trí giả lập. Riêng thẻ quên chấm ra không có vị trí hay mạng, mà ghi giờ khai ra (ví dụ **Quên chấm ra, khai giờ ra 17:30**), giờ vào và lúc nhân viên gửi.
 3. Ghi **Ghi chú** nếu muốn (nhân viên đọc được).
 4. Bấm **Duyệt** hoặc **Từ chối**.
 :::
 
-Với lần quên chấm ra, duyệt thì ca được tính đến giờ ra nhân viên đã khai. Hai tab còn lại là **Đã duyệt** và **Đã từ chối**.
+Với lần quên chấm ra, giờ ra nhân viên khai được tính tạm vào công ngay từ lúc gửi. Duyệt thì giữ giờ đó. Từ chối thì ca trở lại thiếu giờ ra và nhân viên gửi lại được, nên hãy ghi lý do để họ biết cần sửa gì. Hai tab còn lại là **Đã duyệt** và **Đã từ chối**.
+
+Nhân viên chỉ gửi được giờ ra cho ca trong 7 ngày gần nhất và khi kỳ lương tháng đó chưa chốt. Quá hạn hoặc kỳ đã chốt thì nhân viên phải nhờ bạn sửa bảng công.
+
+Bạn cũng duyệt được trên app điện thoại, ở màn **Duyệt chấm công**. Trên app, từ chối thì phải ghi lý do ít nhất 3 ký tự. App chỉ có các lần đang chờ, muốn xem lần đã duyệt hoặc đã từ chối thì mở trên web.
 
 ::: warning Giới hạn khi duyệt
 Kế toán chỉ xem được, không duyệt. Người không phải Quản trị viên cũng không tự duyệt lần chấm của chính mình, cần người khác duyệt.

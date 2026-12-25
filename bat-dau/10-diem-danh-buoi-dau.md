@@ -148,11 +148,13 @@ Nhận xét giúp phụ huynh biết con học thế nào. Nên viết ngay sau 
 
 ::: steps
 1. Ở dòng của buổi đã điểm danh, bấm **Nhận xét**. Hộp **Nhận xét buổi học** hiện ra.
-2. Chọn từng học sinh trong danh sách (có ô **Tìm học sinh...** nếu lớp đông).
-3. Chấm ba tiêu chí theo thang 5 mức ở mục **Đánh giá theo 5 mức**: **Hăng hái**, **Hiểu bài**, **Tập trung**.
-4. Điền **Bài tập về nhà** và **Nhận xét chung** cho buổi. Muốn ghi **Điểm mạnh** và **Cần cải thiện** cho riêng từng em, mở mục **Nhận xét nâng cao (điểm mạnh / cần cải thiện)**.
-5. Bấm **Lưu tất cả**. Phải có ít nhất một nhận xét, nếu không hệ thống báo **Vui lòng nhập ít nhất 1 nhận xét**.
+2. Ở khối **Cho cả lớp**, bấm một mức **👍 Tốt**, **🤝 Khá** hoặc **⚠️ Cần cố gắng** nếu cả lớp học tương đương nhau. Gõ **📝 Bài tập về nhà** và **💬 Nhận xét chung**, rồi bấm **Điền cho cả lớp**. Phần này chỉ điền vào ô còn trống của các em có mặt.
+3. Xem từng em ở danh sách bên dưới, mỗi em một hàng. Em nào khác cả lớp thì bấm lại mức hoặc sửa lời nhận xét ngay trên hàng của em. Buổi có từ 8 em trở lên thì có thêm ô **Tìm tên, mã**.
+4. Muốn ghi **🌟 Điểm mạnh**, **💪 Cần cải thiện**, chấm sao từng tiêu chí hoặc thêm ảnh cho riêng một em, bấm **Chi tiết** ở hàng của em. Chấm sao không bắt buộc.
+5. Bấm **Lưu tất cả**. Chưa nhập gì mới thì nút này mờ, không bấm được.
 :::
+
+Ngay sau khi lưu điểm danh, thông báo **Điểm danh thành công!** cũng có nút **Nhận xét buổi này** để mở thẳng hộp này. Cách viết đầy đủ và cách gửi cho phụ huynh xem ở [Nhận xét buổi học](../diem-danh/nhan-xet-buoi-hoc.md).
 
 ## Lỗi hay gặp
 
