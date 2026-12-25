@@ -150,7 +150,7 @@ Mục này chỉ dành cho Quản trị viên. Kiểm tra bạn đang đăng nh�
 :::
 
 ::: details Có đăng nhập được bằng điện thoại không?
-Được. Trang đăng nhập dùng được trên trình duyệt điện thoại. Trung tâm cũng có thể dùng ứng dụng điện thoại KLASSA, cách dùng nằm ở phần Mobile của tài liệu.
+Được. Trang đăng nhập dùng được trên trình duyệt điện thoại, xem [Mở phần mềm bằng trình duyệt điện thoại](../mobile/dashboard.md). Trung tâm cũng có thể dùng ứng dụng điện thoại KLASSA, xem [Cài đặt và đăng nhập app KLASSA](../mobile/cai-dat-app.md).
 :::
 
 ## Bước tiếp theo

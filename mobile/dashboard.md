@@ -1,58 +1,74 @@
 ---
-title: "Trang Mobile trên web"
-description: "Trang tổng hợp gọn cho điện thoại trong phần mềm web, hiện các thẻ theo vai và cho cài như một ứng dụng."
+title: "Mở phần mềm bằng trình duyệt điện thoại"
+description: "Đăng nhập, mở menu và thêm biểu tượng phần mềm ra màn hình chính điện thoại. Khi nào nên dùng app KLASSA."
 roles: [Quản trị viên, Quản lý chi nhánh, Quản lý, Lễ tân, Giáo viên, Trợ giảng, Kế toán, Nhân sự]
 order: 160
 ---
 
-# Trang Mobile trên web
+# Mở phần mềm bằng trình duyệt điện thoại
 
-Trang **Mobile** gom các việc hay làm nhất của từng vai vào một màn hình gọn, dễ bấm bằng một tay trên điện thoại. Trang chạy trong trình duyệt, không cần cài gì thêm. Nếu bạn muốn một ứng dụng riêng có thông báo đẩy và mở khoá vân tay, xem [Cài đặt app điện thoại](cai-dat-app.md).
+Bạn dùng được phần mềm ngay trên trình duyệt của điện thoại, không cần cài gì. Các mục trong menu giống như trên máy tính, chỉ khác cách mở menu.
 
-## Mở trang Mobile
+## Đăng nhập
 
 ::: steps
-1. Đăng nhập phần mềm trên điện thoại hoặc máy tính.
-2. Vào **AI Hub → Mobile** (nhóm AUTOMATION & AI trong menu).
-3. Phía trên hiện vai của bạn và trạng thái mạng **Online** hoặc **Offline**.
+1. Mở Chrome hoặc Safari trên điện thoại, gõ địa chỉ phần mềm của trung tâm bạn.
+2. Nhập **Email hoặc số điện thoại** và **Mật khẩu**.
+3. Bấm **Đăng nhập vào hệ thống**.
 :::
 
-![Trang Mobile Hub với thanh tab Tổng quan, Giảng dạy, Nhân viên, Cài đặt](../assets/screenshots/mobile-trang-mobile.webp)
+Không đăng nhập được thì xem [Đăng nhập](../tai-khoan/dang-nhap.md). Phụ huynh đăng nhập xong sẽ vào [Cổng Phụ huynh](../cong-phu-huynh/gioi-thieu.md).
 
-## Các tab theo vai
+## Mở menu
 
-Thanh tab chỉ hiện tab dành cho vai của bạn:
+::: steps
+1. Bấm nút ba gạch ở góc trên bên trái. Menu mở ra ở cạnh trái màn hình.
+2. Chọn mục cần dùng.
+3. Nếu menu còn che màn hình, chạm vào vùng tối bên phải để đóng.
+:::
 
-| Tab | Vai thấy | Nội dung |
-| --- | --- | --- |
-| **Tổng quan** | Tất cả | Lời chào, số liệu chính và lối tắt tới các trang hay dùng |
-| **Giảng dạy** | Giáo viên, Trợ giảng | Chấm công, **Lớp học hôm nay**, điểm danh nhanh, xem [Giáo viên dùng trên điện thoại](giao-vien.md) |
-| **Nhân viên** | Giáo viên, Trợ giảng, Nhân sự, Lễ tân, Kế toán, Quản lý | Chấm công vào ra, **Xin nghỉ phép**, giờ làm và lương tháng này |
-| **Tư vấn** | Lễ tân, Quản lý | Số cuộc gọi, chuyển đổi, **Leads hôm nay**, lối tắt tới tuyển sinh |
-| **Tài chính** | Kế toán, Quản trị viên, Quản lý chi nhánh | Thu hôm nay và tháng này, phiếu chờ thu, quá hạn, **Hóa đơn chờ phê duyệt** |
-| **Quản trị** | Quản trị viên, Quản lý chi nhánh | Lối tắt tới báo cáo, nhân sự, tích hợp, cấu hình và quản lý gói mở rộng |
-| **Cài đặt** | Tất cả | Thông báo đẩy và tuỳ chọn của riêng thiết bị này |
+Chạm vào hình tròn có ảnh hoặc chữ cái đầu tên bạn ở góc trên bên phải để mở **Hồ sơ cá nhân**, **Cài đặt** hoặc **Đăng xuất**.
 
-Phụ huynh không dùng trang này mà dùng [Cổng Phụ huynh](../cong-phu-huynh/gioi-thieu.md).
+Nếu trung tâm dùng giao diện mới, các mục cùng nhóm còn hiện thành hàng thẻ ở đầu trang, bạn vuốt ngang để xem hết. Xem thêm [Menu và giao diện](../tai-khoan/menu-va-giao-dien.md).
 
-## Cài trang Mobile như một ứng dụng
+## Thêm biểu tượng ra màn hình chính
 
-Trên Chrome hoặc Safari của điện thoại, dùng chức năng thêm vào màn hình chính của trình duyệt. Biểu tượng KLASSA xuất hiện trên màn hình, mở nhanh như app.
+Làm một lần, lần sau chạm biểu tượng là vào phần mềm, khỏi gõ địa chỉ. Bạn đăng nhập và mở trang **Tổng quan** trước, rồi làm theo loại máy.
+
+### iPhone (Safari)
+
+::: steps
+1. Bấm nút **Chia sẻ**. Chưa thấy nút này thì bấm nút menu cạnh ô địa chỉ trước.
+2. Chọn **Thêm vào Màn hình chính**. Chưa thấy thì kéo danh sách xuống.
+3. Nếu thấy công tắc **Mở dưới dạng ứng dụng web** thì bật lên, rồi bấm **Thêm**.
+:::
+
+### Android (Chrome)
+
+::: steps
+1. Bấm nút ba chấm bên phải ô địa chỉ.
+2. Chọn **Cài đặt và tạo lối tắt** (một số máy ghi **Thêm vào Màn hình chính**).
+3. Chọn **Cài đặt**. Không có nút này thì chọn **Tạo lối tắt**, rồi bấm **Thêm**.
+:::
+
+### Mở từ biểu tượng thì khác gì
+
+Trên iPhone, và trên Android khi đã chọn **Cài đặt**, phần mềm mở trọn màn hình như một ứng dụng. Cuối màn hình có thanh nút gồm **Trang chủ**, **Chat**, vài mục theo vai của bạn (ví dụ **Điểm danh**, **Học sinh**) và **Thêm**. Bấm **Thêm** để mở đủ menu, gõ vào ô **Tìm chức năng…** để tìm nhanh.
+
+Nếu là lối tắt trên Android, phần mềm mở trong Chrome như bình thường.
 
 ::: tip Mẹo
-Máy tính chỉ cần mở trang Mobile để xem giao diện điện thoại trông thế nào. Việc quản lý nhiều cột như báo cáo dài hay cấu hình hệ thống vẫn nên làm trên máy tính.
+Lần đầu mở từ biểu tượng, bạn có thể phải đăng nhập lại.
 :::
 
-::: warning Lưu ý
-Nhãn **Offline** nghĩa là máy đang mất mạng. Dữ liệu mới chỉ cập nhật khi có mạng trở lại.
-:::
+## Khi nào nên dùng app KLASSA
+
+- **App KLASSA** hợp với việc làm hằng ngày như chấm công, điểm danh, nhận xét buổi học, xem phiếu lương. App có thông báo đẩy và mở khoá bằng vân tay hoặc khuôn mặt. Trung tâm cần có gói **Ứng dụng Di động (PWA)**. Xem [Cài đặt và đăng nhập app KLASSA](cai-dat-app.md) và [App KLASSA dành cho nhân viên](app-nhan-vien.md).
+- **Trình duyệt điện thoại** hợp khi trung tâm chưa có gói đó, hoặc khi bạn cần một mục mà app không có.
+- **Máy tính** vẫn tiện hơn với bảng nhiều cột, báo cáo dài và phần cấu hình hệ thống.
 
 ## Câu hỏi thường gặp
 
-::: details Trang Mobile khác gì app KLASSA?
-Trang Mobile là một trang của phần mềm web, mở bằng trình duyệt. App KLASSA là ứng dụng cài từ cửa hàng, đăng nhập bằng mã trung tâm và có thông báo đẩy, mở khoá vân tay.
-:::
-
-::: details Tôi không thấy tab Quản trị hay Tài chính?
-Mỗi tab chỉ hiện với vai được phép. Xem bảng ở trên.
+::: details Trang Mobile trước đây đâu rồi?
+Trang **Mobile** trong **AI Hub** đã được gỡ khỏi phần mềm. Các việc như điểm danh, chấm công, xin nghỉ phép vẫn có trong menu. Bấm vào đường dẫn hoặc biểu tượng cũ của trang này, bạn được đưa về trang chủ.
 :::

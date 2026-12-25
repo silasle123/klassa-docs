@@ -15,10 +15,10 @@ Trong nhóm này, các mục sau dùng được:
 - **Gamification** (bảng xếp hạng)
 - **Phần thưởng & Đổi quà**
 - **Thẻ Năng Lực**
-- **Cài đặt** (phần Gamification, chỉ Quản trị viên thấy trong menu)
+- **Cài đặt** (các tab **Gamification**, **Xung đột** và **Bulk Operations**, chỉ Quản trị viên thấy trong menu)
 
 ::: warning Lưu ý
-Mục **Xác minh Media** chưa vận hành được trọn vẹn, nên chưa dùng. Mục này hiện với Quản trị viên, Quản lý chi nhánh, Quản lý, Giáo viên và Trợ giảng, còn Lễ tân không thấy. Các tab **Media Verification**, **Xung đột**, **Bulk Operations** trong trang **Cài đặt** cũng chưa có tác dụng thực tế.
+Mục **Xác minh Media** chưa vận hành được trọn vẹn, nên chưa dùng. Mục này hiện với Quản trị viên, Quản lý chi nhánh, Quản lý, Giáo viên và Trợ giảng, còn Lễ tân không thấy. Tab **Media Verification** trong trang **Cài đặt** là phần cấu hình của mục này, cũng chưa vận hành trọn vẹn.
 :::
 
 ## Giải quyết xung đột điểm danh
@@ -50,6 +50,18 @@ Nút **Làm mới** tải lại danh sách. Nếu chưa chắc nên chọn bên 
 :::
 
 Giáo viên và trợ giảng cũng xử lý được chỗ lệch ngay trên trang điểm danh. Xem thêm ở [Điểm danh hằng ngày](cham-hang-ngay.md).
+
+### Bật hoặc tắt thông báo xung đột
+
+Khi giáo viên và lễ tân điểm danh lệch nhau, phần mềm gửi tin cho người phụ trách. Quản trị viên bật hoặc tắt tin này cho từng cơ sở:
+
+::: steps
+1. Vào **Điểm danh → Nâng cao → Cài đặt**, chọn cơ sở ở ô **Campus**.
+2. Mở tab **Xung đột**, gạt công tắc **Thông báo xung đột**.
+3. Bấm **Lưu cấu hình**.
+:::
+
+Tắt công tắc thì không ai nhận tin khi hai bên lệch nhau. Phần mềm vẫn tự so hai bên và vẫn đưa chỗ lệch vào trang **Đối chiếu xung đột**. Muốn chọn vai nào được nhận tin, xem [Thông báo](../tin-nhan/thong-bao.md).
 
 ## Bật tính năng điểm và xếp hạng
 
@@ -171,6 +183,26 @@ Ai có link thẻ đều xem được mà không cần đăng nhập. Chỉ gử
 ::: danger Không thể hoàn tác
 Xoá một thẻ trong lịch sử sẽ làm link cũ của thẻ đó không còn dùng được.
 :::
+
+## Cài đặt thao tác hàng loạt
+
+Trang **Bulk Operations** đổi trạng thái hoặc xoá nhiều bản ghi điểm danh đối chiếu cũ trong một khoảng ngày. Phần mềm hiện không tạo thêm loại bản ghi này, nên trang này không đổi điểm danh hằng ngày. Muốn sửa điểm danh hằng ngày, xem [Xem lại, sửa và xoá điểm danh](sua-loi.md).
+
+Tính năng này **mặc định tắt**. Quản trị viên bật theo từng cơ sở:
+
+::: steps
+1. Vào **Điểm danh → Nâng cao → Cài đặt**, chọn cơ sở ở ô **Campus**.
+2. Mở tab **Bulk Operations**, bật công tắc **Bật tính năng**.
+3. Chỉnh các lựa chọn trong bảng dưới, rồi bấm **Lưu cấu hình**.
+4. Bấm **Xem trang** để mở trang **Bulk Operations**.
+:::
+
+| Lựa chọn | Tác dụng |
+| --- | --- |
+| **Yêu cầu phê duyệt** | Bật thì mỗi thao tác phải chờ quản lý duyệt mới chạy. Tắt thì chạy ngay khi tạo |
+| **Số lượng tối đa mỗi lần** | Thao tác có nhiều bản ghi hơn số này thì không chạy, bạn chọn khoảng ngày ngắn hơn |
+| **Cho phép xóa hàng loạt** | Cho xoá nhiều bản ghi cùng lúc. Đã xoá thì không lấy lại được |
+| **Cho phép cập nhật hàng loạt** | Cho đổi trạng thái nhiều bản ghi cùng lúc |
 
 ## Câu hỏi thường gặp
 

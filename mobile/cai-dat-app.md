@@ -78,6 +78,6 @@ Hỏi trung tâm. Mã do trung tâm cung cấp.
 Kiểm tra công tắc **Thông báo đẩy** trong **Cài đặt** của app và quyền thông báo trong cài đặt điện thoại.
 :::
 
-::: details App và trang Mobile trên web khác nhau thế nào?
-Xem [Trang Mobile trên web](dashboard.md).
+::: details App và mở bằng trình duyệt điện thoại khác nhau thế nào?
+App tải từ App Store hoặc CH Play, có thông báo đẩy và mở khoá bằng vân tay hoặc khuôn mặt. Mở bằng trình duyệt thì không cần cài, các mục trong menu giống như trên máy tính. Xem [Mở phần mềm bằng trình duyệt điện thoại](dashboard.md).
 :::

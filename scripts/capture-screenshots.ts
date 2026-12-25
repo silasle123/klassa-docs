@@ -143,9 +143,6 @@ const SHOTS: ShotSpec[] = [
   // ===== 16. Cổng nhân viên =====
   { slug: 'nv-phieu-luong', path: '/employee-portal/payslips', description: 'NV phiếu lương' },
 
-  // ===== 17. Mobile =====
-  { slug: 'mobile-cham-diem-danh', path: '/mobile/teacher', description: 'Mobile GV' },
-
   // ===== 19. Phản hồi =====
   { slug: 'phan-hoi-danh-sach', path: '/feedbacks', description: 'Phản hồi' },
 

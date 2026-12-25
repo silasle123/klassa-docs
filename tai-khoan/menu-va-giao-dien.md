@@ -22,7 +22,7 @@ Menu chia thành nhóm. Mục nào trung tâm chưa mua gói mở rộng thì kh
 | LỚP HỌC | **Lớp học**, **Lịch học** (**Thời khóa biểu**, **Lịch học thử**), **Giáo viên**, **Đề kiểm tra**, **Bài tập về nhà**, **Nhận xét buổi học**, **Phiếu tháng**, **Học online** |
 | TÀI CHÍNH | **Tài chính** (**Tổng quan tài chính**, **Học phí**, **Thanh toán**, **Phiếu phụ thu**...), **Báo cáo** |
 | NHÂN SỰ | **Quản lý HR** |
-| AUTOMATION & AI | **AI Hub**, **Tích hợp**, **Công cụ**, **Mobile** |
+| AUTOMATION & AI | **AI Hub**, **Tích hợp**, **Công cụ** |
 | Quản trị hệ thống | **Quản lý Users**, **Thương hiệu**, **Quản lý Chi nhánh**, **Cấu hình Hệ thống**, **Quản lý Đăng ký**, **Thông báo Popup** |
 | Cổng nhân viên | **Phiếu lương**, **Chấm công của tôi**, **Đăng ký ca**, **Nghỉ phép**, **Phúc lợi**, **Hồ sơ cá nhân** |
 | CẤU HÌNH HỆ THỐNG | **Quản lý Kho**, **Chi nhánh**, **Cài đặt**, **Hỗ trợ** |
@@ -85,5 +85,5 @@ Phần mềm báo "Bạn không có quyền mở trang đó". Nhờ Quản trị
 :::
 
 ::: details Trên điện thoại dùng thế nào?
-Mở bằng trình duyệt điện thoại, bấm nút menu để mở ngăn kéo. Với app điện thoại KLASSA, xem phần hướng dẫn app điện thoại.
+Mở bằng trình duyệt điện thoại, bấm nút menu để mở ngăn kéo. Xem [Mở phần mềm bằng trình duyệt điện thoại](../mobile/dashboard.md). Với app điện thoại KLASSA, xem [Cài đặt và đăng nhập app KLASSA](../mobile/cai-dat-app.md).
 :::
