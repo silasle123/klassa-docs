@@ -50,6 +50,17 @@ Mỗi mục có một công tắc. Tắt mục nào thì phụ huynh không th�
 
 **Trang chủ** và **Hồ sơ** luôn hiện, không có công tắc.
 
+### Trên app điện thoại
+
+App của phụ huynh cũng ẩn theo các công tắc này, từ lần về **Trang chủ** kế tiếp. Mục bị tắt mất khỏi thanh dưới và các ô ở **Trang chủ**. Vài mục trên app xếp khác web:
+
+| Tắt công tắc | Trên app |
+| --- | --- |
+| **Lịch học** | Mất ô **Lịch học** và khung **Hôm nay của con** |
+| **Phiếu thu** | Mất thẻ **Học phí** |
+| **Thông báo** | Mất chuông ở đầu **Trang chủ** |
+| **Đổi quà**, **Thẻ Năng Lực** | Hai mục này chung ô **Sao thưởng**. Tắt một mục thì ô còn phần kia, tắt cả hai thì mất ô |
+
 ## Các mục có công tắc ở nơi khác
 
 | Mục | Mặc định | Bật ở đâu |
@@ -67,6 +78,14 @@ Tên, màu, lời chào là cài đặt chung của trung tâm. Phụ huynh khô
 
 ::: details Tắt Điểm danh thì phụ huynh còn thấy gì?
 Menu, ô ở **Trang chủ** và các số liệu điểm danh biến mất. Phụ huynh vẫn xem được các mục còn bật.
+:::
+
+::: details Tắt Nhận xét buổi học thì thầy cô còn ghi được không?
+Được. Thầy cô vẫn ghi và lưu như thường, gửi qua Zalo vẫn được. Phụ huynh không xem được trên cổng và trên app, cũng không nhận thông báo. Bật lại thì phụ huynh xem được cả những nhận xét đã ghi trong lúc tắt.
+:::
+
+::: details Đã tắt mà app của phụ huynh vẫn hiện mục đó?
+Phụ huynh kéo **Trang chủ** xuống để tải lại. Nếu vẫn còn, app trên máy đó chưa lên bản mới: mở app, chờ khung **Đã có bản cập nhật mới** hiện ở mép trên rồi chạm vào. Không thấy khung thì tắt hẳn app rồi mở lại.
 :::
 
 ::: details Phụ huynh không vào được cổng thì kiểm tra gì?

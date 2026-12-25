@@ -46,7 +46,7 @@ Bên trong có ba thẻ nhỏ:
 
 - **Thương hiệu**: **Tên thương hiệu** (hiện ở góc trên Cổng phụ huynh), **Tiêu đề Portal** (dòng chữ nhỏ hiện dưới tên thương hiệu, ví dụ "Portal Phụ huynh") và **Màu thương hiệu** (mã màu như #0066cc).
 - **Lời chào**: ba câu chào theo giờ. **Lời chào buổi sáng** dùng từ 5:00 đến 11:59, buổi chiều từ 12:00 đến 17:59, còn lại là buổi tối. Bên dưới có khung xem trước lời chào hiện tại.
-- **Tính năng**: công tắc bật hoặc tắt từng mục trên menu của phụ huynh. Tắt mục nào thì phụ huynh không thấy mục đó và không vào được trang đó.
+- **Tính năng**: công tắc bật hoặc tắt từng mục trên menu của phụ huynh. Tắt mục nào thì phụ huynh không thấy mục đó và không vào được trang đó, app điện thoại của phụ huynh cũng ẩn theo. Xem [từng công tắc ẩn những gì](../cong-phu-huynh/cai-dat-cong.md).
 
 ![Thẻ Portal PH, tab Tính năng với các công tắc Bật/Tắt tính năng](../assets/screenshots/thuong-hieu-portal-ph.webp)
 

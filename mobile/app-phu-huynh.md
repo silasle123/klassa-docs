@@ -37,7 +37,7 @@ Phụ huynh không có thẻ **Chat** và **Trợ lý AI**. Chuông thông báo 
 | **Góp ý** | Gửi góp ý và xem trả lời | [Góp ý](../cong-phu-huynh/gop-y.md) |
 | **Đánh giá thầy cô** | Chấm sao thầy cô thay con | Bật ở **Cài đặt → Cấu hình → Đánh giá thầy cô** |
 
-Các ô **Đăng ký thêm môn học**, **Góp ý** và **Đánh giá thầy cô** mặc định tắt. Khi trung tâm chưa bật, ô không hiện ở **Trang chủ**. Cách bật xem [Tuỳ chỉnh và bật tắt Cổng Phụ huynh](../cong-phu-huynh/cai-dat-cong.md).
+Các ô **Đăng ký thêm môn học**, **Góp ý** và **Đánh giá thầy cô** mặc định tắt. Khi trung tâm chưa bật, ô không hiện ở **Trang chủ**. Các mục còn lại mặc định hiện, trung tâm tắt mục nào ở cổng phụ huynh thì app cũng ẩn mục đó. Cách bật tắt xem [Tuỳ chỉnh và bật tắt Cổng Phụ huynh](../cong-phu-huynh/cai-dat-cong.md).
 
 ## Đọc nhận xét buổi học
 
@@ -69,8 +69,8 @@ Phụ huynh có nhiều con: ở các màn như xin nghỉ, đổi quà, bài t�
 
 ## Câu hỏi thường gặp
 
-::: details Tôi không thấy một ô trong danh sách trên?
-Trung tâm đã tắt tính năng đó. Hãy hỏi trung tâm.
+::: details Tôi không thấy một ô hoặc một thẻ nói ở trên?
+Trung tâm đang tắt mục đó. Hãy hỏi trung tâm.
 :::
 
 ::: details Tên mục trên app khác trên web?
