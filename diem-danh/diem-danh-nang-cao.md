@@ -204,6 +204,8 @@ Tính năng này **mặc định tắt**. Quản trị viên bật theo từng c
 | **Cho phép xóa hàng loạt** | Cho xoá nhiều bản ghi cùng lúc. Đã xoá thì không lấy lại được |
 | **Cho phép cập nhật hàng loạt** | Cho đổi trạng thái nhiều bản ghi cùng lúc |
 
+Thao tác chỉ chạy ở những cơ sở đã bật tính năng. Quản trị viên không gắn với cơ sở nào thì một lần chạy gồm mọi cơ sở đã bật. Nếu các cơ sở chỉnh khác nhau, phần mềm theo mức chặt hơn.
+
 ## Câu hỏi thường gặp
 
 ::: details Giáo viên có vào được các trang Nâng cao không?
