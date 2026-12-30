@@ -117,7 +117,7 @@ Mục **Nhận xét lớp tôi** ở menu cho bạn xem, sửa và viết thêm 
 
 Đề mới tạo ở trạng thái chưa công bố, nên phụ huynh chưa thấy điểm cho đến khi bạn công bố. Nếu còn ô điểm vừa gõ chưa lưu, hệ thống nhắc bấm **Lưu điểm** trước.
 
-Xem thêm [Bài đánh giá](../hoc-tap/bai-danh-gia.md) và [Công bố điểm](../hoc-tap/cong-bo-diem.md). Các mục khác trong nhóm **Đề kiểm tra** gồm **Ngân hàng câu hỏi**, **Ma trận đề thi** và **Chấm bài AI** (xem [Chấm bài AI](../hoc-tap/cham-bai-ai.md)). Bạn cũng có **Bài tập về nhà** và **Trò chơi dạy học** ở menu.
+Xem thêm [Bài đánh giá](../hoc-tap/bai-danh-gia.md) và [Công bố điểm](../hoc-tap/cong-bo-diem.md). Các mục khác trong nhóm **Đề kiểm tra** gồm **Ngân hàng câu hỏi**, **Ma trận đề thi** và **Chấm bài AI** (xem [Chấm bài AI](../hoc-tap/cham-bai-ai.md)). Bạn cũng có **Bài tập về nhà** và **Góc trò chơi** ở menu.
 
 ## Cuối tháng
 
